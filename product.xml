@@ -1,25 +1,48 @@
-<products>
-    <product>
-        <id>PLA0007</id>
-        <name>PLATINUM ADULT Κοτόπουλο Μαγειρευτή (FSG) Ξηρά Τροφή Σκύλου</name>
-        <link><link>https://platinumhellas.gr/katastima/platinum-adult-chicken-kotopoulo/</link></link>
-        <image>https://platinumhellas.gr/wp-content/uploads/2023/04/PLATINUM-ADULT-CHICKEN-%CE%9C%CE%91%CE%93%CE%95%CE%99%CE%A1%CE%95%CE%A5%CE%A4%CE%97-%CE%9E%CE%97%CE%A1%CE%91-%CE%A4%CE%A1%CE%9F%CE%A6%CE%97-%CE%A3%CE%9A%CE%A5%CE%9B%CE%9F%CE%A5-%CE%9C%CE%95-%CE%A6%CE%A1%CE%95%CE%A3%CE%9A%CE%9F-%CE%9A%CE%A1%CE%95%CE%91%CE%A3-%CE%9A%CE%9F%CE%A4%CE%9F%CE%A0%CE%9F%CE%A5%CE%9B%CE%9F%CE%A5-1.5KG.jpg</image>
-        <category>ΣΚΥΛΟΣ > Ξηρές Τροφές Μαγειρευτές (FSG) > Ενήλικα ή/και Στειρωμένα Σκυλιά > Ξηρά τροφή σκύλων με 70% φρέσκο κρέας κοτόπουλο </category>
-        <price>19.96</price>
-        <availability>Άμεσα διαθέσιμο</availability>
-        <manufacturer>PLATINUM</manufacturer>
-        <ean>4260208740047</ean>
-    </product>
+<?xml version="1.0" encoding="UTF-8"?>
+<mywebstore>
 
-    <product>
-        <id>12346</id>
-        <name>Σκυλοτροφή Adult Beef 3kg</name>
-        <link>https://www.example.gr/product-2</link>
-        <image>https://www.example.gr/images/product-2.jpg</image>
-        <category>Κατοικίδια &gt; Σκύλος &gt; Σκυλοτροφές</category>
-        <price>12.90</price>
-        <availability>Άμεσα διαθέσιμο</availability>
-        <manufacturer>Example Brand</manufacturer>
-        <ean>5201234567891</ean>
+<created_at>2026-08-20 12:51</created_at>
+<products>
+   <product>
+    <id>PLA0007</id>
+    <name><![CDATA[PLATINUM Adult Κοτόπουλο]]></name>
+    <price_with_vat>19.96</price_with_vat>
+    <availability>Άμεσα διαθέσιμο</availability>
+    <description><![CDATA[ **Platinum Adult Chicken ****μαγειρευτή (FSG)** ξηρά τροφή με **1ο συστατικό το φρέσκο κοτόπουλο (70%)**. Εξαιρετικά **νόστιμη** & **εύπεπτη**, με μαλακή, μαστιχωτή υφή. **Δεν πρήζεται στο στομάχι** και **προωθεί την οδοντική υγιεινή **(δεν βλάπτει σμάλτο/ούλα).
+    +- ✓**Για ενήλικους σκύλους** όλων των φυλών & μεγεθών (κανονική κροκέτα ~1 × 1,5 εκ.)
+    +- ✓**Χωρίς γλουτένη** – υψηλή αφομοίωση & θρεπτικότητα
+    +- ✓**Μαγείρεμα στους χυμούς του κρέατος (FSG)** για ανώτερη γεύση & πεπτικότητα</description>]]></description>
+    <variations>
+        <variation>
+            <variationid>PLA0007-1.5KG</variationid>
+            <size>1.5KG</size>
+            <price_with_vat>19.96</price_with_vat>
+            <availability>Άμεσα διαθέσιμο</availability>
+            <quantity>0</quantity>
+        </variation>
+
+        <variation>
+            <variationid>PLA0001-5KG</variationid>
+            <size>5KG</size>
+            <price_with_vat>43.96</price_with_vat>
+            <availability>Άμεσα διαθέσιμο</availability>
+            <quantity>5</quantity>
+        </variation>
+        <variation>
+            <variationid><PLA0001-2></PLA0001-2>-10KG</variationid>
+            <size>10KG</size>
+            <price_with_vat>77.36</price_with_vat>
+            <availability>Άμεσα διαθέσιμο</availability>
+            <quantity>0</quantity>
+        </variation>
+        <variation>
+            <variationid>PLA0001-2-10KG</variationid>
+            <size>10KG</size>
+            <price_with_vat>77.36</price_with_vat>
+            <availability>Άμεσα διαθέσιμο</availability>
+            <quantity>0</quantity>
+        </variation>
+    </variations>
     </product>
 </products>
+</mywebstore>
