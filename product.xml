@@ -1,48 +1,2294 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<mywebstore>
-
-<created_at>2026-08-20 12:51</created_at>
+<platinumhellas_gr>
+<created_at>2026-08-24 08:13</created_at>
 <products>
-   <product>
-    <id>PLA0007</id>
-    <name><![CDATA[PLATINUM Adult Κοτόπουλο]]></name>
-    <price_with_vat>19.96</price_with_vat>
-    <availability>Άμεσα διαθέσιμο</availability>
-    <description><![CDATA[ **Platinum Adult Chicken ****μαγειρευτή (FSG)** ξηρά τροφή με **1ο συστατικό το φρέσκο κοτόπουλο (70%)**. Εξαιρετικά **νόστιμη** & **εύπεπτη**, με μαλακή, μαστιχωτή υφή. **Δεν πρήζεται στο στομάχι** και **προωθεί την οδοντική υγιεινή **(δεν βλάπτει σμάλτο/ούλα).
-    +- ✓**Για ενήλικους σκύλους** όλων των φυλών & μεγεθών (κανονική κροκέτα ~1 × 1,5 εκ.)
-    +- ✓**Χωρίς γλουτένη** – υψηλή αφομοίωση & θρεπτικότητα
-    +- ✓**Μαγείρεμα στους χυμούς του κρέατος (FSG)** για ανώτερη γεύση & πεπτικότητα</description>]]></description>
-    <variations>
-        <variation>
-            <variationid>PLA0007-1.5KG</variationid>
-            <size>1.5KG</size>
-            <price_with_vat>19.96</price_with_vat>
-            <availability>Άμεσα διαθέσιμο</availability>
-            <quantity>0</quantity>
-        </variation>
-
-        <variation>
-            <variationid>PLA0001-5KG</variationid>
-            <size>5KG</size>
-            <price_with_vat>43.96</price_with_vat>
-            <availability>Άμεσα διαθέσιμο</availability>
-            <quantity>5</quantity>
-        </variation>
-        <variation>
-            <variationid><PLA0001-2></PLA0001-2>-10KG</variationid>
-            <size>10KG</size>
-            <price_with_vat>77.36</price_with_vat>
-            <availability>Άμεσα διαθέσιμο</availability>
-            <quantity>0</quantity>
-        </variation>
-        <variation>
-            <variationid>PLA0001-2-10KG</variationid>
-            <size>10KG</size>
-            <price_with_vat>77.36</price_with_vat>
-            <availability>Άμεσα διαθέσιμο</availability>
-            <quantity>0</quantity>
-        </variation>
-    </variations>
-    </product>
+<product>
+<id>91703</id>
+<name>TEST BOXNOW PHRASE LARGE LOCKER - DO NOT SHIP</name>
+<link>https://platinumhellas.gr/katastima/test-boxnow-phrase-large-locker-do-not-ship/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Όλα τα Προϊόντα</category_path>
+<price_with_vat>1.00</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<quantity>-2</quantity>
+<availability>out of stock</availability>
+<condition>new</condition>
+</product>
+<product>
+<id>91700</id>
+<name>TEST BOXNOW VOLUMETRIC LARGE - DO NOT SHIP</name>
+<link>https://platinumhellas.gr/katastima/test-boxnow-volumetric-large-do-not-ship/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Όλα τα Προϊόντα</category_path>
+<price_with_vat>1.00</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<quantity>-2</quantity>
+<availability>out of stock</availability>
+<condition>new</condition>
+</product>
+<product>
+<id>91697</id>
+<name>TEST BOXNOW CUSTOMER NOTE MEDIUM - DO NOT SHIP</name>
+<link>https://platinumhellas.gr/katastima/test-boxnow-customer-note-medium-do-not-ship/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Όλα τα Προϊόντα</category_path>
+<price_with_vat>1.00</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<quantity>-1</quantity>
+<availability>out of stock</availability>
+<condition>new</condition>
+</product>
+<product>
+<id>91688</id>
+<name>TEST BOXNOW DIMENSIONS - DO NOT SHIP</name>
+<link>https://platinumhellas.gr/katastima/test-boxnow-dimensions-do-not-ship/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Όλα τα Προϊόντα</category_path>
+<price_with_vat>1.00</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<quantity>-1</quantity>
+<availability>out of stock</availability>
+<condition>new</condition>
+</product>
+<product>
+<id>89112</id>
+<name>PLATINUM LickiMat Buddy Turquoise Slow Feeder Μπωλ Αργού Ταΐσματος για Σκύλους 30,5cm x 25,5cm</name>
+<link>https://platinumhellas.gr/katastima/platinum-lickimat-buddy-turquoise-slow-feeder-%ce%bc%cf%80%cf%89%ce%bb-%ce%b1%cf%81%ce%b3%ce%bf%cf%8d-%cf%84%ce%b1%ce%90%cf%83%ce%bc%ce%b1%cf%84%ce%bf%cf%82-%ce%b3%ce%b9%ce%b1-%cf%83%ce%ba%cf%8d%ce%bb/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2026/04/img1200_lickimat_buddy-xl_11.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Όλα τα Προϊόντα</category_path>
+<price_with_vat>14.99</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<quantity>7</quantity>
+<availability>in stock</availability>
+<condition>new</condition>
+</product>
+<product>
+<id>87322</id>
+<name>Σακουλάκια περισυλλογής περιττωμάτων βιοδιασπώμενα, 8 ρολά με συνολικά 120 σακούλες</name>
+<link>https://platinumhellas.gr/katastima/%cf%83%ce%b1%ce%ba%ce%bf%cf%85%ce%bb%ce%ac%ce%ba%ce%b9%ce%b1-%cf%80%ce%b5%cf%81%ce%b9%cf%83%cf%85%ce%bb%ce%bb%ce%bf%ce%b3%ce%ae%cf%82-%cf%80%ce%b5%cf%81%ce%b9%cf%84%cf%84%cf%89%ce%bc%ce%ac%cf%84%cf%89/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2026/03/platinum-hund-kotbeutel.jpg</image>
+<category>Σκύλος > Αξεσουάρ</category>
+<category_path>Σκύλος > Αξεσουάρ</category_path>
+<price_with_vat>10.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<quantity>108</quantity>
+<availability>in stock</availability>
+<description>Οι βιοδιασπώμενες σακούλες είναι απαλλαγμένες από γενετικά τροποποιημένους οργανισμούς καθώς και πλαστικοποιητές, ανθεκτικές στην υγρασία, ενώ οι ιδιοκτήτες σκύλων μπορούν να απολαύσουν μια ευχάριστη αίσθηση και μια ιδιαίτερα ασφαλή αίσθηση λόγω του ματ φινιρίσματος.</description>
+<condition>new</condition>
+</product>
+<product>
+<id>87306</id>
+<name>Platinum Θήκη λιχουδιών για εκπαίδευση σκύλου</name>
+<link>https://platinumhellas.gr/katastima/training-dummy/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2026/03/img1200-dummybeutel.jpg</image>
+<category>Σκύλος > Αξεσουάρ</category>
+<category_path>Σκύλος > Αξεσουάρ</category_path>
+<price_with_vat>10.99</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<quantity>10</quantity>
+<availability>in stock</availability>
+<description>Θήκη λιχουδιών για εκπαίδευση, κατασκευασμένη από υψηλής ποιότητας και ανθεκτικό υλικό</description>
+<condition>new</condition>
+</product>
+<product>
+<id>86582</id>
+<name>PLATINUM Χάρτινο παιχνίδι με φτερό για γάτες</name>
+<link>https://platinumhellas.gr/katastima/cardboard-feather-toy-for-cats/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2026/02/katze-spielzeug-oeko.jpg</image>
+<category>Γάτα > Αξεσουάρ</category>
+<category_path>Γάτα > Αξεσουάρ</category_path>
+<price_with_vat>2.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<quantity>67</quantity>
+<availability>in stock</availability>
+<description>Παιχνίδι απο ανακυκλωμένο χαρτόνι για ατελείωτες ώρες διασκέδασης της γάτας σας!</description>
+<condition>new</condition>
+</product>
+<product>
+<id>85876</id>
+<name>PLATINUM Δοκιμαστικό Πακέτο Μαγειρευτών (FSG) Ξηρών Τροφών Σκύλου</name>
+<link>https://platinumhellas.gr/katastima/dog-samples/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2026/02/PLATINUM-Δοκιμαστικό-Πακέτο-Μαγειρευτών-FSG-Ξηρών-Τροφών-Σκύλου.png</image>
+<category>Σκύλος > Δείγματα τροφών σκύλου</category>
+<category_path>Σκύλος > Δείγματα τροφών σκύλου</category_path>
+<price_with_vat>0.00</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<availability>in stock</availability>
+<description>PLATINUM Δοκιμαστικό Πακέτο Μαγειρευτών (FSG) Ξηρών Τροφών Σκύλου. Μαγειρεύονται ήπια όπως στην κουζίνα ενός σεφ , στους χυμούς του φρέσκου κρέατος, για αξεπέραστη γευστικότητα , υψηλή πεπτικότητα και μαλακή, μασώμενη υφή που δεν πρήζεται στο στομάχι .Επιλέξτε 3 ακριβώς δείγματα 50γρ από όλη τη γκάμα PLATINUM και ανακαλύψτε γιατί, για 7η συνεχή χρονιά , βρίσκεται στην 1η θέση αξιολογήσεων στο CheckForPet.de .</description>
+<condition>new</condition>
+</product>
+<product>
+<id>83247</id>
+<name>PLATINUM ADULT Duo Συνδυασμός Γεύσεων Μοσχάρι &amp; Ιβηρικό Χοιρινό</name>
+<link>https://platinumhellas.gr/katastima/platinum-adult-duo-beef-iberico-5-kg/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2019/12/PLATINUM-ΣΥΝΔΥΑΣΜΟΣ-ΓΕΥΣΕΩΝ-ΜΑΓΕΙΡΕΥΤΗΣ-ΞΗΡΑΣ-ΤΡΟΦΗΣ-ADULT-DUO-TRIO-QUATTRO-PLATINUMHELLAS.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>39.86</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>7450757272237</mpn>
+<gtin>7450757272237</gtin>
+<barcode>7450757272237</barcode>
+<availability>in stock</availability>
+<description>Συνδυασμός γεύσεων από 2 μονοπροτεϊνικές , μαγειρευτές ( FSG ) ξηρές τροφές ενήλικου σκύλου (Μοσχάρι και Ιβηρικό Χοιρινό), χωρίς γλουτένη , με 70% φρέσκο κρέας από μοσχάρι και Ιβηρικό χοιρινό, με συστατικά κατάλληλα για ανθρώπινη κατανάλωση. *Οι απολαυστικές κροκέτες Platinum χρειάζεται να διατηρούνται πάντα στην καλά κλεισμένη αρχική τους συσκευασία. Έτσι οι μαλακές μασώμενες κροκέτες θα παραμένουν φρέσκες μέχρι την τελευταία μπουκιά και προστατευμένες από οξείδωση, βακτήρια, μύκητες, διατηρώντας παράλληλα την ασύγκριτη γευστικότητα και θρεπτικότητά τους.</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>67658</id>
+<name>PLATINUM Xmas-Bits Υποαλλεργικές Μαγειρευτές Λιχουδιές Σκύλου με Φρέσκο Κρέας Ιβηρικού Χοιρινού</name>
+<link>https://platinumhellas.gr/katastima/platinum-xmas-bits-iberico-150-gr/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2024/12/PLATINUM-XMAS-BITS-ΥΠΟΑΛΛΕΡΓΙΚΕΣ-ΜΑΓΕΙΡΕΥΤΕΣ-ΛΙΧΟΥΔΙΕΣ-ΣΚΥΛΟΥ-ΜΕ-ΦΡΕΣΚΟ-ΚΡΕΑΣ-ΙΒΗΡΙΚΟΥ-ΧΟΙΡΙΝΟΥ.jpg</image>
+<category>Σκύλος > Λιχουδιές Μαγειρευτές (FSG) > ClickBits - Λιχουδιές Ιβηρικού Χοιρινού</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>5.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740559</mpn>
+<gtin>4260208740559</gtin>
+<barcode>4260208740559</barcode>
+<availability>out of stock</availability>
+<description>Υποαλλεργικές, πεντανόστιμες, θρεπτικές και εύπεπτες μαγειρευτές ( FSG ) λιχουδιές σκύλου, με 70% φρέσκο κρέας ιβηρικού χοιρινού. Ιδανικές για εκπαίδευση και επιβράβευση!</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+<variations>
+<variation>
+<variationid>67668</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-xmas-bits-iberico-150-gr/?attribute_pa_packaging-size=6-x150gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>32.96</price_with_vat>
+<availability>out of stock</availability>
+</variation>
+<variation>
+<variationid>67667</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-xmas-bits-iberico-150-gr/?attribute_pa_packaging-size=150gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>5.96</price_with_vat>
+<quantity>0</quantity>
+<availability>out of stock</availability>
+</variation>
+</variations>
+</product>
+<product>
+<id>79139</id>
+<name>PLATINUM Stars Turkey Μαγειρευτές Λιχουδιές Σκύλου με 70% Φρέσκια Γαλοπούλα</name>
+<link>https://platinumhellas.gr/katastima/platinum-stars-turkey-185-gr/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2025/09/snacks-hund-stars-turkey-fleisch.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>16.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740559</mpn>
+<gtin>4260208740559</gtin>
+<barcode>4260208740559</barcode>
+<availability>in stock</availability>
+<description>Μαγειρευτές, μαλακές και ακαταμάχητες λιχουδιές σκύλου – οι PLATINUM Stars Turkey με 70% φρέσκια γαλοπούλα, χωρίς δημητριακά, ιδανικές για εκπαίδευση και καθημερινή επιβράβευση.</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>79130</id>
+<name>PLATINUM Stars Salmon Μαγειρευτές Λιχουδιές Σκύλου με 70% Φρέσκο Σολομό</name>
+<link>https://platinumhellas.gr/katastima/platinum-stars-salmon-185-gr/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2025/09/snacks-hund-stars-salmon-fleisch.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>5.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740559</mpn>
+<gtin>4260208740559</gtin>
+<barcode>4260208740559</barcode>
+<availability>in stock</availability>
+<description>Μαγειρευτές, μαλακές και ακαταμάχητες λιχουδιές σκύλου – οι PLATINUM Stars Salmon με 70% φρέσκο σολομό, χωρίς δημητριακά, ιδανικές για εκπαίδευση και καθημερινή επιβράβευση.</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>79066</id>
+<name>PLATINUM Stars Iberico Μαγειρευτές Λιχουδιές Σκύλου με 70% Φρέσκο Ιβηρικό Χοιρινό</name>
+<link>https://platinumhellas.gr/katastima/platinum-stars-iberico-185-gr/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2025/09/PLATINUM-STARS-IBERICO-ΜΑΓΕΙΡΕΥΤΕΣ-ΛΙΧΟΥΔΙΕΣ-ΣΚΥΛΟΥ-ΜΕ-ΦΡΕΣΚΟ-ΙΒΗΡΙΚΟ-ΧΟΙΡΙΝΟ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>5.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740559</mpn>
+<gtin>4260208740559</gtin>
+<barcode>4260208740559</barcode>
+<availability>in stock</availability>
+<description>Μαγειρευτές, μαλακές και ακαταμάχητες λιχουδιές σκύλου – οι PLATINUM Stars Iberico με 70% φρέσκο ιβηρικό χοιρινό, χωρίς δημητριακά, ιδανικές για εκπαίδευση και καθημερινή επιβράβευση.</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>78205</id>
+<name>PLATINUM ADULT Duo Συνδυασμός Γεύσεων Μοσχάρι &amp; Κοτόπουλο</name>
+<link>https://platinumhellas.gr/katastima/platinum-adult-duo-beef-chicken/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2025/09/Gemini_Generated_Image_4ube6e4ube6e4ube.png</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>37.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>7450757675632</mpn>
+<gtin>7450757675632</gtin>
+<barcode>7450757675632</barcode>
+<availability>in stock</availability>
+<description>Συνδυασμός γεύσεων από 2 μονοπροτεϊνικές , μαγειρευτές ( FSG ) ξηρές τροφές ενήλικου σκύλου (Μοσχάρι και Κοτόπουλο), χωρίς γλουτένη , με 70% φρέσκο κρέας Ιβηρικό χοιρινό και κοτόπουλο, με συστατικά κατάλληλα για ανθρώπινη κατανάλωση. *Οι απολαυστικές κροκέτες Platinum χρειάζεται να διατηρούνται πάντα στην καλά κλεισμένη αρχική τους συσκευασία. Έτσι οι μαλακές μασώμενες κροκέτες θα παραμένουν φρέσκες μέχρι την τελευταία μπουκιά και προστατευμένες από οξείδωση, βακτήρια, μύκητες, διατηρώντας παράλληλα την ασύγκριτη γευστικότητα και θρεπτικότητά τους.</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>76500</id>
+<name>PLATINUM Πτυσσόμενο Μπουκάλι Νερού για Σκύλους 550ml</name>
+<link>https://platinumhellas.gr/katastima/platinum-dog-drinking-bottle-550-ml/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2025/07/platinum-hund-trinkflasche-offen.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος > Αξεσουάρ</category_path>
+<price_with_vat>11.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<availability>in stock</availability>
+<description>Πρακτικό και πτυσσόμενο μπουκάλι νερού για σκύλους με ενσωματωμένο μπολ σιλικόνης. Ιδανικό για βόλτες, ταξίδια και δραστηριότητες στη φύση. Χωρίς BPA, εύκολο στη χρήση και στον καθαρισμό.</description>
+<condition>new</condition>
+</product>
+<product>
+<id>61525</id>
+<name>Platinum Puppy Mini Κοτόπουλο Μαγειρευτή (Fsg) Ξηρά Τροφή για Κουτάβια 900gr</name>
+<link>https://platinumhellas.gr/katastima/platinum-mini-puppy-chicken-900-gr/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2024/06/PLATINUM-MINI-PUPPY-CHICKEN-ΜΑΓΕΙΡΕΥΤΗ-ΞΗΡΑ-ΤΡΟΦΗ-ΜΙΚΡΟΣΩΜΟΥ-ΚΟΥΤΑΒΙΟΥ-ΜΕ-ΦΡΕΣΚΟ-ΚΡΕΑΣ-ΚΟΤΟΠΟΥΛΟΥ-900ΓΡ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>14.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740054</mpn>
+<gtin>4260208740054</gtin>
+<barcode>4260208740054</barcode>
+<quantity>9</quantity>
+<availability>in stock</availability>
+<description>Platinum Mini Puppy Chicken 900g – μαγειρευτή (FSG) ξηρά τροφή ανάπτυξης με 1ο συστατικό το φρέσκο κοτόπουλο (70%) . Ιδανική για κουτάβια μικρόσωμων φυλών, με υψηλή αφομοίωση , DHA για ανάπτυξη εγκεφάλου &amp; όρασης, ισορροπία ασβεστίου–φωσφόρου και μαλακή, μαστιχωτή υφή . Δεν πρήζεται στο στομάχι και προάγει την οδοντική υγιεινή . ✓ Ιδανική για κουτάβια έως 10kg (mini κροκέτα ~1 × 0,5 εκ.) ✓ DHA &amp; ισορροπία ασβεστίου–φωσφόρου για υγιή ανάπτυξη ✓ Χωρίς γλουτένη , υψηλή θρεπτικότητα &amp; εύπεπτη</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>61538</id>
+<name>PLATINUM ADULT Mini Αρνί Μαγειρευτή (Fsg) Ξηρά Τροφή Σκύλου 900gr</name>
+<link>https://platinumhellas.gr/katastima/platinum-mini-adult-lamb-900-gr/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2024/06/PLATINUM-MINI-ADULT-LAMB-ΜΑΓΕΙΡΕΥΤΗ-ΞΗΡΑ-ΤΡΟΦΗ-ΜΙΚΡΟΣΩΜΟΥ-ΕΝΗΛΙΚΟΥ-ΣΚΥΛΟΥ-ΜΕ-ΦΡΕΣΚΟ-ΚΡΕΑΣ-ΑΡΝΙΟΥ-900ΓΡ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>16.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740061</mpn>
+<gtin>4260208740061</gtin>
+<barcode>4260208740061</barcode>
+<availability>out of stock</availability>
+<description>Platinum Adult Lamb Mini μαγειρευτή (FSG) ξηρά τροφή με 1ο συστατικό το φρέσκο αρνί (70%) . Εξαιρετικά νόστιμη &amp; εύπεπτη , με μαλακή, μαστιχωτή υφή. Δεν πρήζεται στο στομάχι και προωθεί την οδοντική υγιεινή (δεν βλάπτει σμάλτο/ούλα). ✓ Ιδανική για μικρόσωμους σκύλους έως 10kg (Mini κροκέτα ~1 × 0,5 εκ.) ✓ Χωρίς γλουτένη , υψηλή αφομοίωση &amp; μέγιστη θρεπτικότητα ✓ Μαγείρεμα στους χυμούς του κρέατος (FSG) για ανώτερη γεύση</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>61681</id>
+<name>PLATINUM ADULT Mini Μοσχάρι Μαγειρευτή (Fsg) Ξηρά Τροφή Σκύλου 900gr</name>
+<link>https://platinumhellas.gr/katastima/platinum-mini-adult-beef-900-gr/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2024/05/PLATINUM-MINI-ADULT-BEEF-ΜΑΓΕΙΡΕΥΤΗ-ΞΗΡΑ-ΤΡΟΦΗ-ΜΙΚΡΟΣΩΜΟΥ-ΕΝΗΛΙΚΟΥ-ΣΚΥΛΟΥ-ΜΕ-ΦΡΕΣΚΟ-ΚΡΕΑΣ-ΜΟΣΧΑΡΙΟΥ-900ΓΡ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>15.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740672</mpn>
+<gtin>4260208740672</gtin>
+<barcode>4260208740672</barcode>
+<availability>in stock</availability>
+<description>Platinum Adult Beef Mini – μαγειρευτή (FSG) ξηρά τροφή με 1ο συστατικό το φρέσκο μοσχάρι (70%) . Εξαιρετικά νόστιμη &amp; εύπεπτη , με μαλακή, μαστιχωτή υφή. Δεν πρήζεται στο στομάχι και προωθεί την οδοντική υγιεινή (δεν βλάπτει σμάλτο/ούλα). ✓ Ιδανική για μικρόσωμους σκύλους έως 10kg (mini κροκέτα ~1 × 0,5 εκ.) ✓ Χωρίς γλουτένη , χωρίς σιτηρά, ιδανική για σκύλους με ευαισθησίες ✓ Μαγείρεμα στους χυμούς του κρέατος (FSG) για ανώτερη γεύση</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>61670</id>
+<name>Platinum Adult Mini Ιβηρικό Μαγειρευτή (Fsg) Ξηρά Τροφή Σκύλου 900gr</name>
+<link>https://platinumhellas.gr/katastima/platinum-mini-adult-iberico-900-gr/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2024/07/PLATINUM-MINI-ADULT-IBERICO-ΜΑΓΕΙΡΕΥΤΗ-ΞΗΡΑ-ΤΡΟΦΗ-ΜΙΚΡΟΣΩΜΟΥ-ΕΝΗΛΙΚΟΥ-ΣΚΥΛΟΥ-ΜΕ-ΦΡΕΣΚΟ-ΚΡΕΑΣ-ΙΒΗΡΙΚΟΥ-ΧΟΙΡΙΝΟΥ-900ΓΡ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>15.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740184</mpn>
+<gtin>4260208740184</gtin>
+<barcode>4260208740184</barcode>
+<availability>in stock</availability>
+<description>Platinum Mini Adult Iberico 900g – μαγειρευτή (FSG) ξηρά τροφή με 1ο συστατικό το φρέσκο Ιβηρικό χοιρινό (70%) . Εξαιρετικά νόστιμη &amp; εύπεπτη , μεμαλακή, μαστιχωτή υφή. Δεν πρήζεται στο στομάχι και προωθεί την οδοντική υγιεινή (δεν βλάπτει σμάλτο/ούλα). ✓ Ιδανική για μικρόσωμους σκύλους έως 10kg (mini κροκέτα ~1 × 0,5 εκ.) ✓ Χωρίς γλουτένη , χωρίς σιτηρά, ιδανική για σκύλους με ευαισθησίες ✓ Μαγείρεμα στους χυμούς του κρέατος (FSG) για ανώτερη γεύση</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>66836</id>
+<name>PLATINUM Δοσομετρητής Κλινικής Μαγειρευτής (FSG) Ξηράς Τροφής</name>
+<link>https://platinumhellas.gr/katastima/platinum-vetactive-messbecher/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2021/01/PLATINUM-ΔΟΣΟΜΕΤΡΗΤΗΣ-ΜΑΓΕΙΡΕΥΤΗΣ-ΤΡΟΦΗΣ-ΣΚΥΛΟΥ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος > Αξεσουάρ</category_path>
+<price_with_vat>0.00</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<availability>out of stock</availability>
+<description>Ο πρακτικός δοσομετρητής είναι κατάλληλος για όλες τις μαγειρευτές ( FSG ) ξηρές τροφές της PLATINUM και έτσι βοηθά στην μέτρηση της σωστής ποσότητας τροφής για τον σκύλο σας με ακρίβεια και ευκολία.</description>
+<condition>new</condition>
+</product>
+<product>
+<id>66823</id>
+<name>PLATINUM Skin Clean + Care Spray Gel για Καθαρισμό, Φροντίδα Δέρματος Σκύλου, Γάτας 100ml</name>
+<link>https://platinumhellas.gr/katastima/platinum-skin-clean-care-spray-gel-100-ml/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2024/11/PLATINUM-SKIN-CLEAN-CARE-SPRAY-ΤΖΕΛ-ΓΙΑ-ΚΑΘΑΡΙΣΜΟ-ΦΡΟΝΤΙΔΑ-ΔΕΡΜΑΤΟΣ-ΦΑΓΟΥΡΑ-HOT-SPOTS-ΕΚΖΕΜΑ-ΔΕΡΜΑΤΙΚΑ-ΣΚΥΛΟΥ-ΓΑΤΑΣ-100ML.jpg</image>
+<category>Γάτα > Περιποίηση > Φροντίδα Δέρματος Γάτας</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>12.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740177</mpn>
+<gtin>4260208740177</gtin>
+<barcode>4260208740177</barcode>
+<availability>in stock</availability>
+<description>Το SkinClean+Care είναι ένα τζελ (σπρέι) για τον καθαρισμό και τη φροντίδα του δέρματος. Είναι κατάλληλο για σκύλους και γάτες όλων των φυλών και ηλικιών.</description>
+<condition>new</condition>
+</product>
+<product>
+<id>66817</id>
+<name>PLATINUM Skin Clean + Care Τζελ για Καθαρισμό, Φροντίδα Δέρματος Σκύλου, Γάτας 100ml</name>
+<link>https://platinumhellas.gr/katastima/platinum-skin-clean-care-gel-100-ml/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2024/11/PLATINUM-SKIN-CLEAN-CARE-ΤΖΕΛ-ΓΙΑ-ΚΑΘΑΡΙΣΜΟ-ΦΡΟΝΤΙΔΑ-ΔΕΡΜΑΤΟΣ-ΦΑΓΟΥΡΑ-HOT-SPOTS-ΕΚΖΕΜΑ-ΔΕΡΜΑΤΙΚΑ-ΣΚΥΛΟΥ-ΓΑΤΑΣ-100ML.jpg</image>
+<category>Γάτα > Περιποίηση > Φροντίδα Δέρματος Γάτας</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>13.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740177</mpn>
+<gtin>4260208740177</gtin>
+<barcode>4260208740177</barcode>
+<quantity>0</quantity>
+<availability>out of stock</availability>
+<description>Το SkinClean+Care είναι ένα τζελ (σπρέι) για τον καθαρισμό και τη φροντίδα του δέρματος. Είναι κατάλληλο για σκύλους και γάτες όλων των φυλών και ηλικιών.</description>
+<condition>new</condition>
+</product>
+<product>
+<id>66466</id>
+<name>PLATINUM Eye Clean + Care Καθαριστικό Υγρό Διάλυμα Περιοχής Ματιών Σκύλου, Γάτας 100ml</name>
+<link>https://platinumhellas.gr/katastima/platinum-eye-clean-care-100-ml/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2024/11/PLATINUM-EYE-CLEAN-CARE-ΚΑΘΑΡΙΣΤΙΚΟ-ΥΓΡΟ-ΜΑΤΙΩΝ-ΣΚΥΛΟΥ-ΓΑΤΑΣ-100ML.jpg</image>
+<category>Σκύλος > Περιποίηση > Φροντίδα Ματιών</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>17.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740177</mpn>
+<gtin>4260208740177</gtin>
+<barcode>4260208740177</barcode>
+<availability>in stock</availability>
+<description>Το EyeClean+Care μας είναι ένα απαλό υγρό που έχει σχεδιαστεί για να καθαρίζει και να θρέφει την ευαίσθητη περιοχή γύρω από τα μάτια. Κατάλληλο για σκύλους και γάτες όλων των φυλών και ηλικιών.</description>
+<condition>new</condition>
+</product>
+<product>
+<id>66457</id>
+<name>PLATINUM Ear Clean + Care Καθαριστικό Υγρό Διάλυμα Αυτιών Σκύλου, Γάτας 100ml</name>
+<link>https://platinumhellas.gr/katastima/platinum-ear-clean-care-100-ml/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2024/11/PLATINUM-EAR-CLEAN-CARE-ΥΓΡΟ-ΚΑΘΑΡΙΣΤΙΚΟ-ΑΥΤΙΩΝ-ΣΚΥΛΟΥ-ΓΑΤΑΣ.jpg</image>
+<category>Σκύλος > Περιποίηση > Φροντίδα Αυτιών</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>15.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740177</mpn>
+<gtin>4260208740177</gtin>
+<barcode>4260208740177</barcode>
+<availability>in stock</availability>
+<description>Το υγρό μας διάλυμα EarClean+Care είναι ειδικά σχεδιασμένο για να καθαρίζει απαλά και να περιποιείται το ευαίσθητο δέρμα γύρω από το αυτί του κατοικίδιου ζώου σας, συμπεριλαμβανομένου του εξωτερικού ακουστικού πόρου. Κατάλληλο για σκύλους και γάτες όλων των φυλών και ηλικιών.</description>
+<condition>new</condition>
+</product>
+<product>
+<id>66454</id>
+<name>LickiMat Yoggie Pot Τιρκουάζ Slow Feeder Μπωλ Αργού Ταΐσματος για Σκύλους</name>
+<link>https://platinumhellas.gr/katastima/lickimat-yoggie-pot-tirkouaz/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2024/11/LICKIMAT-YOGGIE-POT-SLOW-FEEDER-ΜΠΩΛ-ΑΡΓΟΥ-ΤΑΙΣΜΑΤΟΣ-ΣΚΥΛΟΥ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Όλα τα Προϊόντα</category_path>
+<price_with_vat>18.99</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<quantity>6</quantity>
+<availability>in stock</availability>
+<description>Το LickiMat Yoggie Pot είναι ένα νέο καινοτόμο μπολ σκύλου που μπορεί να συνδυαστεί τέλεια με την υγρή τροφή μας που παρασκευάζεται με FSG. Τα πλεονεκτήματα του LickiMat Yoggie Pot είναι πολλά και πείθουν έμπειρους εκπαιδευτές ζώων παγκοσμίως. Η ιδέα βασίζεται στο να δίνει στον σκύλο προκλήσεις με τις κατάλληλες ανταμοιβές με τη μορφή φαγητού ή λιχουδιών. Με αυτόν τον τρόπο, ο σκύλος παραμένει απασχολημένος για μεγαλύτερο χρονικό διάστημα, ενώ το φαγητό μπορεί να καταναλωθεί σε μικρές μερίδες.</description>
+<condition>new</condition>
+</product>
+<product>
+<id>61516</id>
+<name>PLATINUM ADULT Mini Κοτόπουλο Μαγειρευτή (FSG) Ξηρά Τροφή Σκύλου 900gr</name>
+<link>https://platinumhellas.gr/katastima/platinum-mini-adult-chicken-900-gr/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2024/05/PLATINUM-MINI-ADULT-CHICKEN-ΜΑΓΕΙΡΕΥΤΗ-ΞΗΡΑ-ΤΡΟΦΗ-ΜΙΚΡΟΣΩΜΟΥ-ΕΝΗΛΙΚΟΥ-ΣΚΥΛΟΥ-ΜΕ-ΦΡΕΣΚΟ-ΚΡΕΑΣ-ΚΟΤΟΠΟΥΛΟΥ-900ΓΡ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Όλα τα Προϊόντα</category_path>
+<price_with_vat>13.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740047</mpn>
+<gtin>4260208740047</gtin>
+<barcode>4260208740047</barcode>
+<availability>in stock</availability>
+<description>Platinum Mini Adult Chicken 900g – μαγειρευτή (FSG) ξηρά τροφή με 1ο συστατικό το φρέσκο κοτόπουλο (70%) . Εξαιρετικά νόστιμη &amp; εύπεπτη , με μαλακή, μαστιχωτή υφή. Δεν πρήζεται στο στομάχι και προωθεί την οδοντική υγιεινή (δεν βλάπτει σμάλτο/ούλα). ✓ Ιδανική για μικρόσωμους σκύλους έως 10kg (mini κροκέτα ~1 × 0,5 εκ.) ✓ Χωρίς γλουτένη , υψηλή αφομοίωση &amp; θρεπτικότητα ✓ Μαγείρεμα στους χυμούς του κρέατος (FSG) για ανώτερη γεύση</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>64308</id>
+<name>PLATINUM ADULT Mini Duo Συνδυασμός Γεύσεων Μοσχάρι &amp; Κοτόπουλο 2x900gr</name>
+<link>https://platinumhellas.gr/katastima/platinum-adult-mini-duo-beef-chicken-900-gr/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2024/09/beef_chicken_900.png</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>28.46</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>7450757675632</mpn>
+<gtin>7450757675632</gtin>
+<barcode>7450757675632</barcode>
+<quantity>974</quantity>
+<availability>in stock</availability>
+<description>Συνδυασμός γεύσεων από 2 μονοπροτεϊνικές , μαγειρευτές ( FSG ) ξηρές τροφές ενήλικου σκύλου (Ιβηρικό Χοιρινό και Κοτόπουλο), χωρίς γλουτένη , με 70% φρέσκο κρέας από Μοσχάρι και κοτόπουλο, με συστατικά κατάλληλα για ανθρώπινη κατανάλωση. *Οι απολαυστικές κροκέτες Platinum χρειάζεται να διατηρούνται πάντα στην καλά κλεισμένη αρχική τους συσκευασία. Έτσι οι μαλακές μασώμενες κροκέτες θα παραμένουν φρέσκες μέχρι την τελευταία μπουκιά και προστατευμένες από οξείδωση, βακτήρια, μύκητες, διατηρώντας παράλληλα την ασύγκριτη γευστικότητα και θρεπτικότητά τους.</description>
+<condition>new</condition>
+<sale_price>28.46</sale_price>
+</product>
+<product>
+<id>64303</id>
+<name>PLATINUM Απολαυστικό Πακέτο Γνωριμίας Μικρόσωμου Σκύλου</name>
+<link>https://platinumhellas.gr/katastima/platinum-yummy-trial-package-mini-dogs/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2024/09/PLATINUM-ΑΠΟΛΑΥΣΤΙΚΟ-ΠΑΚΕΤΟ-ΓΝΩΡΙΜΙΑΣ-ΜΑΓΕΙΡΕΥΤΩΝ-ΤΡΟΦΩΝ-ΛΙΧΟΥΔΙΩΝ-ΜΙΚΡΟΣΩΜΟΥ-ΣΚΥΛΟΥ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Όλα τα Προϊόντα</category_path>
+<price_with_vat>28.56</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<quantity>11</quantity>
+<availability>in stock</availability>
+<description>Απολαυστικό πακέτο γνωριμίας για ενήλικους σκύλους, με 1 x 900gr PLATINUM ADULT (Μοσχάρι) , 3 x 185gr PLATINUM MENU (Σολομός, Μοσχάρι, Ιβηρικό Χοιρινό, Γαλοπούλα), 1 x 150gr PLATINUM Click-Bits (Κοτόπουλο και Αρνί), 1 καπάκι menu και 1 δοσομετρητή .</description>
+<condition>new</condition>
+<sale_price>28.56</sale_price>
+</product>
+<product>
+<id>64298</id>
+<name>PLATINUM Δημοφιλές Πακέτο Γνωριμίας Μικρόσωμου Σκύλου</name>
+<link>https://platinumhellas.gr/katastima/platinum-popular-trial-package-mini-dogs/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2024/09/PLATINUM-ΔΗΜΟΦΙΛΕΣ-ΠΑΚΕΤΟ-ΓΝΩΡΙΜΙΑΣ-ΜΑΓΕΙΡΕΥΤΩΝ-ΤΡΟΦΩΝ-ΛΙΧΟΥΔΙΩΝ-ΜΙΚΡΟΣΩΜΟΥ-ΣΚΥΛΟΥ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Όλα τα Προϊόντα</category_path>
+<price_with_vat>26.56</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>7450757777726</mpn>
+<gtin>7450757777726</gtin>
+<barcode>7450757777726</barcode>
+<quantity>42</quantity>
+<availability>in stock</availability>
+<description>Δημοφιλές πακέτο γνωριμίας για ενήλικους μικρόσωμους σκύλους, με 1 x 900gr PLATINUM ADULT (Κοτόπουλο) , 3 x 185gr PLATINUM MENU (Κοτόπουλο, Ψάρι), 1 x 150gr PLATINUM Click-Bits (Κοτόπουλο και Αρνί), 1 καπάκι menu και 1 δοσομετρητή .</description>
+<condition>new</condition>
+<sale_price>26.56</sale_price>
+</product>
+<product>
+<id>64263</id>
+<name>PLATINUM Γκουρμέ Πακέτο Γνωριμίας Μικρόσωμου Σκύλου</name>
+<link>https://platinumhellas.gr/katastima/platinum-gourme-trial-package-mini-dogs/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2024/09/PLATINUM-ΓΚΟΥΡΜΕ-ΠΑΚΕΤΟ-ΓΝΩΡΙΜΙΑΣ-ΜΙΚΡΟΣΩΜΟΥ-ΣΚΥΛΟΥ-ΜΑΓΕΙΡΕΥΤΗ-ΤΡΟΦΗ-ΑΡΝΙ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Όλα τα Προϊόντα</category_path>
+<price_with_vat>29.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<quantity>43</quantity>
+<availability>in stock</availability>
+<description>Γκουρμέ πακέτο γνωριμίας για ενήλικους σκύλους, με 1 x 900gr PLATINUM ADULT (Αρνί) , 3 x 185gr PLATINUM MENU (Κοτόπουλο, Μοσχάρι, Ιβηρικό Χοιρινό, Γαλοπούλα), 1 x 150gr PLATINUM Click-Bits (Κοτόπουλο και Αρνί), 1 καπάκι σιλικόνης και 1 δοσομετρητή .</description>
+<condition>new</condition>
+<sale_price>29.96</sale_price>
+</product>
+<product>
+<id>64260</id>
+<name>PLATINUM Υποαλλεργικό Πακέτο Γνωριμίας Μικρόσωμου Ενήλικου Σκύλου</name>
+<link>https://platinumhellas.gr/katastima/hypoallergenic-trail-package-mini-dogs/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2024/09/PLATINUM-ΥΠΟΑΛΛΕΡΓΙΚΟ-ΠΑΚΕΤΟ-ΓΝΩΡΙΜΙΑΣ-ΜΙΚΡΟΣΩΜΟΥ-ΣΚΥΛΟΥ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Όλα τα Προϊόντα</category_path>
+<price_with_vat>28.56</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<quantity>46</quantity>
+<availability>in stock</availability>
+<description>Υποαλλεργικό πακέτο γνωριμίας για ενήλικους μικρόσωμους σκύλους, με 1 x 900gr PLATINUM ADULT Mini (Ιβηρικό Χοιρινό) , 3 x 185gr PLATINUM MENU (Γαλοπούλα, Σολομός, Πάπια, Ιβηρικό Χοιρινό), 1 x 150gr PLATINUM Click-Bits (Κοτόπουλο και Αρνί), 1 καπάκι σιλικόνης και 1 δοσομετρητή .</description>
+<condition>new</condition>
+<sale_price>28.56</sale_price>
+</product>
+<product>
+<id>63556</id>
+<name>PLATINUM ADULT Mini Duo Συνδυασμός Γεύσεων Ιβηρικό Χοιρινό &amp; Κοτόπουλο 2x900gr</name>
+<link>https://platinumhellas.gr/katastima/platinum-adult-mini-duo-chicken-iberico-900gr/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2024/09/iber_ch_900_combo.png</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>28.46</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>7450757675632</mpn>
+<gtin>7450757675632</gtin>
+<barcode>7450757675632</barcode>
+<quantity>967</quantity>
+<availability>in stock</availability>
+<description>Συνδυασμός γεύσεων από 2 μονοπροτεϊνικές , μαγειρευτές ( FSG ) ξηρές τροφές ενήλικου σκύλου (Ιβηρικό Χοιρινό και Κοτόπουλο), χωρίς γλουτένη , με 70% φρέσκο κρέας Ιβηρικό χοιρινό και κοτόπουλο, με συστατικά κατάλληλα για ανθρώπινη κατανάλωση. *Οι απολαυστικές κροκέτες Platinum χρειάζεται να διατηρούνται πάντα στην καλά κλεισμένη (ιδανικά με το κλιπ Platinum) αρχική τους συσκευασία. Έτσι οι μαλακές μασώμενες κροκέτες θα παραμένουν φρέσκες μέχρι την τελευταία μπουκιά και προστατευμένες από οξείδωση, βακτήρια, μύκητες, διατηρώντας παράλληλα την ασύγκριτη γευστικότητα και θρεπτικότητά τους.</description>
+<condition>new</condition>
+<sale_price>28.46</sale_price>
+</product>
+<product>
+<id>63546</id>
+<name>PLATINUM ADULT Mini Quattro Συνδυασμός Γεύσεων Αρνί, Ιβηρικό Χοιρινό, Κοτόπουλο &amp; Μοσχάρι 4x900γρ</name>
+<link>https://platinumhellas.gr/katastima/platinum-adult-mini-quattro-900-gr/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2024/09/PLATINUM-ADULT-MINI-QUATTRO-ΣΥΝΔΥΑΣΜΟΣ-ΜΑΓΕΙΡΕΥΤΩΝ-ΞΗΡΩΝ-ΤΡΟΦΩΝ-ΓΙΑ-ΜΙΚΡΟΣΩΜΑ-ΣΚΥΛΙΑ-ΚΟΤΟΠΟΥΛΟ-ΜΟΣΧΑΡΙ-ΙΒΗΡΙΚΟ-ΑΡΝΙ-900ΓΡ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>53.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>74507573775341</mpn>
+<gtin>74507573775341</gtin>
+<barcode>74507573775341</barcode>
+<quantity>38</quantity>
+<availability>in stock</availability>
+<description>Συνδυασμός γεύσεων από 4 μονοπρωτεϊνικές , μαγειρευτές ( FSG ) ξηρές τροφές ενήλικου μικρόσωπου σκύλου (Αρνί, Ιβηρικό Χοιρινό, Κοτόπουλο και Μοσχάρι), χωρίς γλουτένη , με 70% φρέσκο κρέας από αρνί, Ιβηρικό χοιρινό, κοτόπουλο και μοσχάρι, με συστατικά κατάλληλα για ανθρώπινη κατανάλωση. *Οι απολαυστικές κροκέτες Platinum χρειάζεται να διατηρούνται πάντα στην καλά κλεισμένη (ιδανικά με το κλιπ Platinum) αρχική τους συσκευασία. Έτσι οι μαλακές μασώμενες κροκέτες θα παραμένουν φρέσκες μέχρι την τελευταία μπουκιά και προστατευμένες από οξείδωση, βακτήρια, μύκητες, διατηρώντας παράλληλα την ασύγκριτη γευστικότητα και θρεπτικότητά τους.</description>
+<condition>new</condition>
+<sale_price>53.96</sale_price>
+</product>
+<product>
+<id>62646</id>
+<name>PLATINUM VETACTIVE Sensitive Μαγειρευτή (FSG) Ξηρά Τροφή Σκύλου</name>
+<link>https://platinumhellas.gr/katastima/platinum-vetactive-sensitive/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2024/08/trockennahrung-vetactive-hund-sensitive-turkey14.jpg</image>
+<category>Σκύλος > Ξηρές Τροφές Μαγειρευτές (FSG) > Ενήλικα ή/και Στειρωμένα Σκυλιά > Ευαίσθητο Πεπτικό</category>
+<category_path>Σκύλος > Ξηρές Τροφές Μαγειρευτές (FSG) > Ενήλικα ή/και Στειρωμένα Σκυλιά</category_path>
+<price_with_vat>26.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260646190176</mpn>
+<gtin>4260646190176</gtin>
+<barcode>4260646190176</barcode>
+<availability>in stock</availability>
+<description>Κλινική &amp; Υποαλλεργική μαγειρευτή ξηρά τροφή σκύλου ( FSG ) χωρίς σιτηρά , με 70% φρέσκο κρέας Γαλοπούλας, κατάλληλη για σκύλους με διάρροια και λοιπές πεπτικές διαταραχές. *Οι απολαυστικές κροκέτες Platinum χρειάζεται να διατηρούνται πάντα στην καλά κλεισμένη αρχική τους συσκευασία. Έτσι οι μαλακές μασώμενες κροκέτες θα παραμένουν φρέσκες μέχρι την τελευταία μπουκιά και προστατευμένες από οξείδωση, βακτήρια, μύκητες, διατηρώντας παράλληλα την ασύγκριτη γευστικότητα και θρεπτικότητά τους. *Η Platinum Vetactive Sensitive είναι διαθέσιμη σε νέα ανανεωμένη συσκευασία με zip που ξανακλείνει! &amp;nbsp;</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>60829</id>
+<name>Platinum Doggy Coach Σωληνάριο Ταΐσματος Υγρών Τροφών Platinum</name>
+<link>https://platinumhellas.gr/katastima/platinum-doggy-coach/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2024/06/PLATINUM-DOGGY-COACH.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Όλα τα Προϊόντα</category_path>
+<price_with_vat>6.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<quantity>21</quantity>
+<availability>in stock</availability>
+<description>Με το σωληνάριο ταΐσματος Doggy Coach μπορείτε να ανταμείψετε τον σκύλο σας γρήγορα και εύκολα. Είναι ιδανικό για εκπαίδευση σκύλων, βόλτα, ταξίδια ή εν κινήσει. Χάρη στο λεπτό σχήμα του, το Doggy Coach χωράει σε κάθε τσάντα ή τσέπη σακακιού/μπουφάν.Ο όγκος του σωλήνα τροφοδοσίας είναι 89 ml. Είναι κατασκευασμένος από ασφαλή για τρόφιμα σιλικόνη και είναι 100% χωρίς BPA. Το καπάκι μπορεί να ξεβιδωθεί τελείως για εύκολο καθάρισμα και γέμισμα. Επιπλέον, πλένεται στο πλυντήριο πιάτων.Το απαλό, εύκαμπτο και ταυτόχρονα πολύ σταθερό σχήμα το καθιστά εύκολο στο χειρισμό για κάθε ιδιοκτήτη σκύλου.</description>
+<condition>new</condition>
+</product>
+<product>
+<id>60824</id>
+<name>LickiMat Keeper Βάση Στήριγμα για Μπωλ Αργού Ταΐσματος Lickimat Buddy &amp; Tuff</name>
+<link>https://platinumhellas.gr/katastima/lickimat-keeper/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2024/06/LICKIMAT-KEEPER-ΣΤΗΡΙΓΜΑ-ΓΙΑ-LICKIMAT-BUDDY-TUFF-PLATINUMHELLAS.GR_.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Όλα τα Προϊόντα</category_path>
+<price_with_vat>16.99</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<quantity>7</quantity>
+<availability>in stock</availability>
+<description>Το LickiMat Keeper είναι ένα στήριγμα που αναπτύχθηκε για το LickiMat Buddy και το LickiMat Buddy Tuff. Τα πλεονεκτήματα των χαλιών LickiMat είναι διαφορετικά και πείθουν τους έμπειρους εκπαιδευτές ζώων σε όλο τον κόσμο. Ο φύλακας κρατά το LickiMat και τη βρεγμένη τροφή πάνω του με ασφάλεια στη θέση του και διασφαλίζει ότι ο σκύλος δεν μπορεί να μασήσει το χαλάκι.</description>
+<condition>new</condition>
+</product>
+<product>
+<id>60635</id>
+<name>PLATINUM ADULT Trio Συνδυασμός Γεύσεων Κοτόπουλο, Ιβηρικό Χοιρινό &amp; Μοσχάρι</name>
+<link>https://platinumhellas.gr/katastima/platinum-adult-trio-chicken-iberico-beef/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2019/12/PLATINUM-ΣΥΝΔΥΑΣΜΟΣ-ΓΕΥΣΕΩΝ-ΜΑΓΕΙΡΕΥΤΗΣ-ΞΗΡΑΣ-ΤΡΟΦΗΣ-ADULT-DUO-TRIO-QUATTRO-PLATINUMHELLAS.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>53.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>7450757488478</mpn>
+<gtin>7450757488478</gtin>
+<barcode>7450757488478</barcode>
+<availability>in stock</availability>
+<description>Συνδυασμός γεύσεων από 3 μονοπροτεϊνικές , μαγειρευτές ( FSG ) ξηρές τροφές ενήλικου σκύλου (Κοτόπουλο, Ιβηρικό Χοιρινό και Μοσχάρι), χωρίς γλουτένη , με 70% φρέσκο κρέας από κοτόπουλο, ιβηρικό χοιρινό και μοσχάρι, με συστατικά κατάλληλα για ανθρώπινη κατανάλωση. *Οι απολαυστικές κροκέτες Platinum χρειάζεται να διατηρούνται πάντα στην καλά κλεισμένη αρχική τους συσκευασία. Έτσι οι μαλακές μασώμενες κροκέτες θα παραμένουν φρέσκες μέχρι την τελευταία μπουκιά και προστατευμένες από οξείδωση, βακτήρια, μύκητες, διατηρώντας παράλληλα την ασύγκριτη γευστικότητα και θρεπτικότητά τους.</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>60109</id>
+<name>PLATINUM ADULT Trio Συνδυασμός Γεύσεων Αρνί, Ιβηρικό Χοιρινό &amp; Μοσχάρι</name>
+<link>https://platinumhellas.gr/katastima/platinum-adult-trio-lamb-iberico-beef/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2019/12/PLATINUM-ΣΥΝΔΥΑΣΜΟΣ-ΓΕΥΣΕΩΝ-ΜΑΓΕΙΡΕΥΤΗΣ-ΞΗΡΑΣ-ΤΡΟΦΗΣ-ADULT-DUO-TRIO-QUATTRO-PLATINUMHELLAS.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>59.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>7450757488478</mpn>
+<gtin>7450757488478</gtin>
+<barcode>7450757488478</barcode>
+<availability>in stock</availability>
+<description>Συνδυασμός γεύσεων από 3 μονοπροτεϊνικές , μαγειρευτές ( FSG ) ξηρές τροφές ενήλικου σκύλου (Αρνί, Ιβηρικό Χοιρινό και Μοσχάρι), χωρίς γλουτένη , με 70% φρέσκο κρέας από αρνί, Ιβηρικό χοιρινό και μοσχάρι, με συστατικά κατάλληλα για ανθρώπινη κατανάλωση. *Οι απολαυστικές κροκέτες Platinum χρειάζεται να διατηρούνται πάντα στην καλά κλεισμένη αρχική τους συσκευασία. Έτσι οι μαλακές μασώμενες κροκέτες θα παραμένουν φρέσκες μέχρι την τελευταία μπουκιά και προστατευμένες από οξείδωση, βακτήρια, μύκητες, διατηρώντας παράλληλα την ασύγκριτη γευστικότητα και θρεπτικότητά τους.</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>58646</id>
+<name>PLATINUM Meatcrisp Kitten Συνδυασμός Αποξηραμένων Ξηρών Τροφών για Γατάκια με Φρέσκο Κοτόπουλο &amp; Ψάρι</name>
+<link>https://platinumhellas.gr/katastima/platinum-meatcrisp-kitten-chicken-fish/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2024/05/PLATINUM-MEATCRISP-ΣΥΝΔΥΑΣΜΟΣ-ΑΠΟΞΗΡΑΜΕΝΩΝ-ΞΗΡΩΝ-ΤΡΟΦΩΝ-ΓΑΤΑΣ-ΜΕ-ΦΡΕΣΚΟ-ΚΟΤΟΠΟΥΛΟ-ΚΑΙ-ΨΑΡΙ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Γάτα</category_path>
+<price_with_vat>16.50</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<availability>in stock</availability>
+<description>Το πακέτο περιλαμβάνει:1 συσκευασία Αποξηραμένη &amp; πεντανόστιμη ξηρά τροφή για γατάκια γάτες, με 83% φρέσκο κοτόπουλο, ταυρίνη, χωρίς γλουτένη, χωρίς ενισχυτικά γεύσης!1 συσκευασία Αποξηραμένη &amp; πεντανόστιμη ξηρά τροφή για γατάκια, με 86% φρέσκο ψάρι, ταυρίνη, λάδι καρύδας, χωρίς γλουτένη, χωρίς ενισχυτικά γεύσης!</description>
+<condition>new</condition>
+</product>
+<product>
+<id>58641</id>
+<name>PLATINUM Meatcrisp Sterilised Συνδυασμός Αποξηραμένων Ξηρών Τροφών για Στειρωμένες Γάτες με Φρέσκο Κοτόπουλο &amp; Ψάρι</name>
+<link>https://platinumhellas.gr/katastima/platinum-meatcrisp-sterilised-chicken-fish/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2024/05/PLATINUM-MEATCRISP-ΣΥΝΔΥΑΣΜΟΣ-ΑΠΟΞΗΡΑΜΕΝΩΝ-ΞΗΡΩΝ-ΤΡΟΦΩΝ-ΓΑΤΑΣ-ΜΕ-ΦΡΕΣΚΟ-ΚΟΤΟΠΟΥΛΟ-ΚΑΙ-ΨΑΡΙ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Όλα τα Προϊόντα</category_path>
+<price_with_vat>15.90</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<availability>in stock</availability>
+<description>Το πακέτο περιλαμβάνει:1 συσκευασία Αποξηραμένη &amp; πεντανόστιμη ξηρά τροφή για στειρωμένες γάτες, με 83% φρέσκο κοτόπουλο, ταυρίνη, χωρίς γλουτένη, χωρίς ενισχυτικά γεύσης!1 συσκευασία Αποξηραμένη &amp; πεντανόστιμη ξηρά τροφή για στειρωμένες γάτες, με 82% φρέσκο ψάρι, ταυρίνη, λάδι καρύδας, χωρίς γλουτένη, χωρίς ενισχυτικά γεύσης!</description>
+<condition>new</condition>
+</product>
+<product>
+<id>58621</id>
+<name>PLATINUM Meatcrisp Adult Συνδυασμός Αποξηραμένων Ξηρών Τροφών για Ενήλικες Γάτες με Φρέσκο Κοτόπουλο &amp; Ψάρι</name>
+<link>https://platinumhellas.gr/katastima/platinum-meatcrisp-adult-chicken-fish/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2024/05/PLATINUM-MEATCRISP-ΣΥΝΔΥΑΣΜΟΣ-ΑΠΟΞΗΡΑΜΕΝΩΝ-ΞΗΡΩΝ-ΤΡΟΦΩΝ-ΓΑΤΑΣ-ΜΕ-ΦΡΕΣΚΟ-ΚΟΤΟΠΟΥΛΟ-ΚΑΙ-ΨΑΡΙ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Όλα τα Προϊόντα</category_path>
+<price_with_vat>15.20</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<availability>in stock</availability>
+<description>Το πακέτο περιλαμβάνει:1 συσκευασία Αποξηραμένη &amp; πεντανόστιμη ξηρά τροφή για ενήλικες γάτες, με 83% φρέσκο κοτόπουλο, ταυρίνη, χωρίς γλουτένη, χωρίς ενισχυτικά γεύσης!1 συσκευασία Αποξηραμένη &amp; πεντανόστιμη ξηρά τροφή για ενήλικες γάτες, με 82% φρέσκο ψάρι, ταυρίνη, λάδι καρύδας, χωρίς γλουτένη, χωρίς ενισχυτικά γεύσης!</description>
+<condition>new</condition>
+</product>
+<product>
+<variations>
+<variation>
+<variationid>55292</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-click-bits-chicken-lamb-1x300gr/?attribute_pa_packaging-size=6-x150gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>25.76</price_with_vat>
+<quantity>0</quantity>
+<availability>out of stock</availability>
+</variation>
+<variation>
+<variationid>55291</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-click-bits-chicken-lamb-1x300gr/?attribute_pa_packaging-size=150gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>4.56</price_with_vat>
+<quantity>265</quantity>
+<availability>in stock</availability>
+</variation>
+</variations>
+</product>
+<product>
+<id>55002</id>
+<name>PLATINUM Meatcrisp Kitten Fish Αποξηραμένη Ξηρά Τροφή για Γατάκια με 86% Φρέσκο Ψάρι</name>
+<link>https://platinumhellas.gr/katastima/platinum-meatcrisp-kitten-fish/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2024/02/PLATINUM-MEATCRISP-KITTEN-FISH-ΑΠΟΞΗΡΑΜΕΝΗ-ΞΗΡΑ-ΤΡΟΦΗ-ΓΙΑ-ΓΑΤΑΚΙΑ-ΜΕ-86-ΦΡΕΣΚΟ-ΚΡΕΑΣ-ΨΑΡΙΟΥ-PLATINUM-HELLAS.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Γάτα</category_path>
+<price_with_vat>8.50</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<availability>in stock</availability>
+<description>Αποξηραμένη &amp; πεντανόστιμη ξηρά τροφή για γατάκια, με 86% φρέσκο κρέας ψαριού, ταυρίνη, χωρίς γλουτένη, χωρίς ενισχυτικά γεύσης! &amp;nbsp;</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>54893</id>
+<name>PLATINUM Meatcrisp Sterilised Fish Αποξηραμένη Ξηρά Τροφή για Στειρωμένες Γάτες με 83% Φρέσκο Ψάρι</name>
+<link>https://platinumhellas.gr/katastima/platinum-meatcrisp-sterilized-fish/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2024/02/PLATINUM-MEATCRISP-STERILISED-FISH-ΑΠΟΞΗΡΑΜΕΝΗ-ΞΗΡΑ-ΤΡΟΦΗ-ΓΙΑ-ΣΤΕΙΡΩΜΕΝΕΣ-ΓΑΤΕΣ-ΜΕ-82-ΦΡΕΣΚΟ-ΚΡΕΑΣ-ΨΑΡΙΟΥ-PLATINUM-HELLAS.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Όλα τα Προϊόντα</category_path>
+<price_with_vat>8.30</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<availability>in stock</availability>
+<description>Αποξηραμένη &amp; πεντανόστιμη ξηρά τροφή για στειρωμένες γάτες, με 82% φρέσκο ψάρι, ταυρίνη, λάδι καρύδας, χωρίς γλουτένη, χωρίς ενισχυτικά γεύσης!</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>53815</id>
+<name>PLATINUM Meatcrisp Adult Fish Αποξηραμένη Ξηρά Τροφή για Ενήλικες Γάτες με 82% Φρέσκο Ψάρι</name>
+<link>https://platinumhellas.gr/katastima/meatcrisp-adult-fish/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2024/01/PLATINUM-MEATCRISP-ADULT-FISH-ΑΠΟΞΗΡΑΜΕΝΗ-ΞΗΡΑ-ΤΡΟΦΗ-ΓΙΑ-ΕΝΗΛΙΚΕΣ-ΓΑΤΕΣ-ΜΕ-82-ΦΡΕΣΚΟ-ΚΡΕΑΣ-ΨΑΡΙΟΥ-PLATINUM-HELLAS.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Όλα τα Προϊόντα</category_path>
+<price_with_vat>8.30</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<availability>in stock</availability>
+<description>Αποξηραμένη &amp; πεντανόστιμη ξηρά τροφή για ενήλικες γάτες, με 82% φρέσκο ψάρι, ταυρίνη, λάδι καρύδας, χωρίς γλουτένη, χωρίς ενισχυτικά γεύσης!</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>52478</id>
+<name>LickiMat Buddy TUFF Slow Feeder Μπωλ Αργού Ταΐσματος για Σκύλους 20εκ.</name>
+<link>https://platinumhellas.gr/katastima/lickimat-buddy-tuff-dog-slow-feeder-20-cm/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2023/12/LICKIMAT-BUDDY-TUFF-DOG-ΜΠΩΛ-ΑΡΓΟΥ-ΤΑΪΣΜΑΤΟΣ-SLOW-FEEDER-ΓΙΑ-ΣΚΥΛΟΥΣ-PLATINUMHELLAS.GR_.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Όλα τα Προϊόντα</category_path>
+<price_with_vat>12.99</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<quantity>4</quantity>
+<availability>in stock</availability>
+<description>Τα LickiMat Buddy TUFF έχουν σχεδιαστεί για να συνδυάζουν ξηρές, υγρές, ωμές και ιδιαίτερα μαλακές ή υγρές τροφές και λιχουδιές για σκύλους ταυτόχρονα χωρίς να δημιουργούν χάος. Όπως όλα τα slow feeder μπωλ LickiMat, μπορούν να χρησιμοποιηθούν για λιχουδιές ή ως πλήρες και κομψό μπωλ αργού ταΐσματος και επιπλέον απασχόλησης για σκύλους.*Κατάλληλο για κουτάβια και ενήλικους σκύλους.</description>
+<condition>new</condition>
+</product>
+<product>
+<id>52463</id>
+<name>LickiMat Slomo Turquoise Slow Feeder Μπωλ Αργού Ταΐσματος για Σκύλους, Γάτες 20εκ.</name>
+<link>https://platinumhellas.gr/katastima/lickimat-slomo-turquoise-slow-feeder-dog-20-cm/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2023/12/LICKIMAT-SLOMO-DOG-TURQUOISE-ΜΠΩΛ-ΑΡΓΟΥ-ΤΑΪΣΜΑΤΟΣ-SLOW-FEEDER-ΓΙΑ-ΣΚΥΛΟΥΣ-PLATINUMHELLAS.GR_.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Όλα τα Προϊόντα</category_path>
+<price_with_vat>13.99</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<quantity>4</quantity>
+<availability>in stock</availability>
+<description>Τα LickiMat SloMo έχουν σχεδιαστεί για να συνδυάζουν ξηρές, υγρές, ωμές και ιδιαίτερα μαλακές ή υγρές τροφές και λιχουδιές για σκύλους και γάτες ταυτόχρονα χωρίς να δημιουργούν χάος. Όπως όλα τα slow feeder μπωλ LickiMat, μπορούν να χρησιμοποιηθούν για λιχουδιές ή ως πλήρες και κομψό μπωλ αργού ταΐσματος και επιπλέον απασχόλησης για σκύλους.*Κατάλληλο για κουτάβια και ενήλικους σκύλους.</description>
+<condition>new</condition>
+</product>
+<product>
+<id>52453</id>
+<name>LickiMat Slomo Red Slow Feeder Μπωλ Αργού Ταΐσματος για Σκύλους, Γάτες 20εκ.</name>
+<link>https://platinumhellas.gr/katastima/lickimat-slomo-cat-red-20-cm/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2023/12/LICKIMAT-SLOMO-CAT-RED-ΜΠΩΛ-ΑΡΓΟΥ-ΤΑΪΣΜΑΤΟΣ-SLOW-FEEDER-ΓΙΑ-ΓΑΤΕΣ-PLATINUMHELLAS.GR_.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Όλα τα Προϊόντα</category_path>
+<price_with_vat>13.99</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<quantity>0</quantity>
+<availability>out of stock</availability>
+<description>Τα LickiMat SloMo έχουν σχεδιαστεί για να συνδυάζουν ξηρές, υγρές, ωμές και ιδιαίτερα μαλακές ή υγρές τροφές και λιχουδιές για σκύλους και γάτες ταυτόχρονα χωρίς να δημιουργούν χάος. Όπως όλα τα slow feeder μπωλ LickiMat, μπορούν να χρησιμοποιηθούν για λιχουδιές ή ως πλήρες και κομψό μπωλ αργού ταΐσματος και επιπλέον απασχόλησης για γάτες.*Κατάλληλο για γάτες κάθε μεγέθους.</description>
+<condition>new</condition>
+</product>
+<product>
+<id>52449</id>
+<name>PLATINUM Καπάκι Σιλικόνης για Μαγειρευτή (FSG) Υγρή Τροφή Menu 185γρ και 90γρ</name>
+<link>https://platinumhellas.gr/katastima/platinum-wet-food-silicone-lid-90-185-gr/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2023/12/PLATINUM-ΚΑΠΑΚΙ-ΣΙΛΙΚΟΝΗΣ-ΓΙΑ-MENU-185ΓΡ-90ΓΡ-PLATINUMHELLAS.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος > Αξεσουάρ</category_path>
+<price_with_vat>1.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<quantity>63</quantity>
+<availability>in stock</availability>
+<description>Πρακτικό και διακοσμητικό καπάκι με λογότυπο PLATINUM για κλείσιμο των μαγειρευτών (FSG) υγρών τροφών menu Platinum 185γρ και 90γρ.</description>
+<condition>new</condition>
+</product>
+<product>
+<id>52442</id>
+<name>PLATINUM Καπάκι Σιλικόνης για Μαγειρευτή (FSG) Υγρή Τροφή Menu 375γρ</name>
+<link>https://platinumhellas.gr/katastima/platinum-menu-slicone-lid-cover-375gr/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2023/12/PLATINUM-ΚΑΠΑΚΙ-ΣΙΛΙΚΟΝΗΣ-ΓΙΑ-MENU-375ΓΡ-PLATINUMHELLAS.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος > Αξεσουάρ</category_path>
+<price_with_vat>2.46</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<quantity>97</quantity>
+<availability>in stock</availability>
+<description>Πρακτικό και διακοσμητικό καπάκι με λογότυπο PLATINUM για κλείσιμο των μαγειρευτών (FSG) υγρών τροφών menu Platinum 375γρ.</description>
+<condition>new</condition>
+</product>
+<product>
+<id>52408</id>
+<name>PLATINUM ADULT Trio Συνδυασμός Γεύσεων Αρνί, Μοσχάρι &amp; Κοτόπουλο</name>
+<link>https://platinumhellas.gr/katastima/platinum-adult-trio-lamb-beef-chicken/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2019/12/PLATINUM-ΣΥΝΔΥΑΣΜΟΣ-ΓΕΥΣΕΩΝ-ΜΑΓΕΙΡΕΥΤΗΣ-ΞΗΡΑΣ-ΤΡΟΦΗΣ-ADULT-DUO-TRIO-QUATTRO-PLATINUMHELLAS.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>58.46</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>7450757488478</mpn>
+<gtin>7450757488478</gtin>
+<barcode>7450757488478</barcode>
+<availability>in stock</availability>
+<description>Συνδυασμός γεύσεων από 3 μονοπρωτεϊνικές , μαγειρευτές ( FSG ) ξηρές τροφές ενήλικου σκύλου (Αρνί, Μοσχάρι και Κοτόπουλο), χωρίς γλουτένη , με 70% φρέσκο κρέας αρνί, μοσχάρι και κοτόπουλο, με συστατικά κατάλληλα για ανθρώπινη κατανάλωση. *Οι απολαυστικές κροκέτες Platinum χρειάζεται να διατηρούνται πάντα στην καλά κλεισμένη αρχική τους συσκευασία. Έτσι οι μαλακές μασώμενες κροκέτες θα παραμένουν φρέσκες μέχρι την τελευταία μπουκιά και προστατευμένες από οξείδωση, βακτήρια, μύκητες, διατηρώντας παράλληλα την ασύγκριτη γευστικότητα και θρεπτικότητά τους.</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>47751</id>
+<name>PLATINUM Συνδυασμός Λιχουδιών Σκύλου Fit Bits Detox, Mobility, Protect, Relax</name>
+<link>https://platinumhellas.gr/katastima/platinum-fit-bits-syndyasmos-lixoudion/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2023/08/PLATINUM-FIT-BITS-ΣΥΝΔΥΑΣΜΟΣ-ΜΑΓΕΙΡΕΥΤΕΣ-ΛΕΙΤΟΥΡΓΙΚΕΣ-ΛΙΧΟΥΔΙΕΣ-ΣΚΥΛΟΥ-ΜΕ-ΦΡΕΣΚΟ-ΚΡΕΑΣ-ΚΟΤΟΠΟΥΛΟΥ.jpg</image>
+<category>Σκύλος > Λιχουδιές Μαγειρευτές (FSG) > Λειτουργικές λιχουδιές για χαλάρωση</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>33.86</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740559</mpn>
+<gtin>4260208740559</gtin>
+<barcode>4260208740559</barcode>
+<availability>in stock</availability>
+<description>Συνδυασμός λειτουργικών μαγειρευτών λιχουδιών σκύλου με 73% φρέσκο κρέας κοτόπουλου και πολύτιμα φυτικά συστατικά Platinum Fit Bits Detox, Mobility, Protect και Relax που είναι κατάλληλες για αποτοξίνωση, ενίσχυση αρθρώσεων, προστασία από εξωπαράσιτα και χαλάρωση αντίστοιχα.Το πακέτο περιλαμβάνει 1 συσκευασία 150γρ από 4 διαφορετικές λειτουργικές λιχουδιές!</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>47744</id>
+<name>Platinum Συνδυασμός Λιχουδιών Σκύλου Sticks, Bits με Κοτόπουλο, Αρνί, Κουνέλι</name>
+<link>https://platinumhellas.gr/katastima/platinum-fit-sticks-click-bits-syndyasmos-lixoudion/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2023/08/PLATINUM-ΣΥΝΔΥΑΣΜΟΣ-ΛΙΧΟΥΔΙΩΝ-FIT-STICKS-CLICK-BITS-ΚΟΤΟΠΟΥΛΟ-ΑΡΝΙ-ΚΟΥΝΕΛΙ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>23.76</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740542</mpn>
+<gtin>4260208740542</gtin>
+<barcode>4260208740542</barcode>
+<availability>in stock</availability>
+<description>PLATINUM ΣΥΝΔΥΑΣΜΟΣ ΛΙΧΟΥΔΙΩΝ ΣΚΥΛΟΥ ΣΕ ΝΟΣΤΙΜΑ ΚΑΙ ΕΥΠΕΠΤΑ ΣΤΙΚΣ ΚΑΙ ΜΠΟΥΚΙΤΣΕΣ ΜΕ ΦΡΕΣΚΟ ΚΟΤΟΠΟΥΛΟ, ΑΡΝΙ, ΚΟΥΝΕΛΙ ΚΑΙ ΠΟΛΥΤΙΜΑ ΒΟΤΑΝΑ Το πακέτο με τις 3 λιχουδιές περιέχει: 1 μαγειρευτή λιχουδιά 300γρ PLATINUM FIT STICKS ME 76% φρέσκο κρέας κοτόπουλου και αρνιού 1 μαγειρευτή λιχουδιά 300γρ PLATINUM FIT STICKS με 76% φρέσκο κρέας κοτόπουλου και κουνελιού 2 μαγειρευτές λιχουδιές 150γρ PLATINUM CLICK BITS με 76% φρέσκο κρέας κοτόπουλου και αρνιού Το πακέτο με τις 6 λιχουδιές περιέχει: 2 μαγειρευτές λιχουδιές 300γρ PLATINUM FIT STICKS ME 76% φρέσκο κρέας κοτόπουλου και αρνιού 2 μαγειρευτές λιχουδιές 300γρ PLATINUM FIT STICKS με 76% φρέσκο κρέας κοτόπουλου και κουνελιού 4 μαγειρευτές λιχουδιές 150γρ PLATINUM CLICK BITS με 76% φρέσκο κρέας κοτόπουλου και αρνιού &amp;nbsp;</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>47703</id>
+<name>PLATINUM Fit-Bits Relax Μαγειρευτές Λιχουδιές Σκύλου με 73% Φρέσκο Κοτόπουλο</name>
+<link>https://platinumhellas.gr/katastima/platinum-fit-bits-relax-150-gr/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2023/08/PLATINUM-FIT-BITS-RELAX-ΜΑΓΕΙΡΕΥΤΕΣ-ΛΙΧΟΥΔΙΕΣ-ΓΙΑ-ΧΑΛΑΡΩΣΗ-ΣΚΥΛΟΥ-ΜΕ-ΦΡΕΣΚΟ-ΚΟΤΟΠΟΥΛΟ.jpg</image>
+<category>Σκύλος > Λιχουδιές Μαγειρευτές (FSG) > Λειτουργικές λιχουδιές για χαλάρωση</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>8.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740559</mpn>
+<gtin>4260208740559</gtin>
+<barcode>4260208740559</barcode>
+<availability>in stock</availability>
+<description>Νόστιμες, θρεπτικές, εύπεπτες, μονοπρωτεΐνικές, μαγειρευτές ( FSG ) λιχουδιές σκύλου, με 73% φρέσκο κρέας κοτόπουλου. Ιδανικές για εκπαίδευση και επιβράβευση! Τα λειτουργικά σνακ Fit-Bits Detox υποστηρίζουν τον σκύλο σας κάθε φορά που είναι ανήσυχος, νευρικός ή αγχωμένος.</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>47696</id>
+<name>PLATINUM Fit-Bits Detox Μαγειρευτές Λιχουδιές Σκύλου με 73% Φρέσκο Κοτόπουλο</name>
+<link>https://platinumhellas.gr/katastima/platinum-fit-bits-detox-150-gr/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2023/08/PLATINUM-FIT-BITS-DETOX-ΜΑΓΕΙΡΕΥΤΕΣ-ΛΙΧΟΥΔΙΕΣ-ΓΙΑ-ΑΠΟΤΟΞΙΝΩΣΗ-ΣΚΥΛΟΥ-ΜΕ-ΦΡΕΣΚΟ-ΚΟΤΟΠΟΥΛΟ.jpg</image>
+<category>Σκύλος > Λιχουδιές Μαγειρευτές (FSG) > Λειτουργικές λιχουδιές για αποτοξίνωση</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>8.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740559</mpn>
+<gtin>4260208740559</gtin>
+<barcode>4260208740559</barcode>
+<availability>in stock</availability>
+<description>Νόστιμες, θρεπτικές, εύπεπτες, μονοπρωτεΐνικές, μαγειρευτές ( FSG ) λιχουδιές σκύλου, με 73% φρέσκο κρέας κοτόπουλου. Ιδανικές για εκπαίδευση και επιβράβευση! Τα λειτουργικά σνακ Fit-Bits Detox βοηθούν τον σκύλο σας να αποβάλει τις τοξίνες και να μείνει μακριά από αλλεργίες, δερματικά και δυσανεξίες.</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>47613</id>
+<name>PLATINUM Fit-Bits Mobility Μαγειρευτές Λιχουδιές Σκύλου με 73% Φρέσκο Κοτόπουλο</name>
+<link>https://platinumhellas.gr/katastima/platinum-fit-bits-mobility-150gr/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2023/08/PLATINUM-FIT-BITS-MOBILITY-ΜΑΓΕΙΡΕΥΤΕΣ-ΛΙΧΟΥΔΙΕΣ-ΓΙΑ-ΑΡΘΡΩΣΕΙΣ-ΣΚΥΛΟΥ-ΜΕ-ΦΡΕΣΚΟ-ΚΟΤΟΠΟΥΛΟ.jpg</image>
+<category>Σκύλος > Λιχουδιές Μαγειρευτές (FSG) > Λειτουργικές λιχουδιές για αρθρώσεις</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>8.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740559</mpn>
+<gtin>4260208740559</gtin>
+<barcode>4260208740559</barcode>
+<availability>in stock</availability>
+<description>Νόστιμες, θρεπτικές, εύπεπτες, μονοπρωτεΐνικές, μαγειρευτές ( FSG ) λιχουδιές σκύλου, με 73% φρέσκο κρέας κοτόπουλου. Ιδανικές για εκπαίδευση και επιβράβευση! Τα λειτουργικά σνακ Fit-Bits Mobility υποστηρίζουν τις αρθρώσεις του σκύλου σας.</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>47604</id>
+<name>PLATINUM Fit-Bits Protect Μαγειρευτές, Αντιπαρασιτικές Λιχουδιές Σκύλου με 73% Φρέσκο Κοτόπουλο</name>
+<link>https://platinumhellas.gr/katastima/platinum-fit-bits-protect-150-gr/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2023/08/PLATINUM-FIT-BITS-PROTECT-ΜΑΓΕΙΡΕΥΤΕΣ-ΑΝΤΙΠΑΡΑΣΙΤΙΚΕΣ-ΛΙΧΟΥΔΙΕΣ-ΣΚΥΛΟΥ-ΜΕ-ΦΡΕΣΚΟ-ΚΟΤΟΠΟΥΛΟ.jpg</image>
+<category>Σκύλος > Λιχουδιές Μαγειρευτές (FSG) > Λειτουργικές αντιπαρασιτικές λιχουδιές</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>8.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740559</mpn>
+<gtin>4260208740559</gtin>
+<barcode>4260208740559</barcode>
+<availability>in stock</availability>
+<description>Νόστιμες, θρεπτικές, εύπεπτες, μονοπρωτεΐνικές, μαγειρευτές ( FSG ) λιχουδιές σκύλου, με 73% φρέσκο κρέας κοτόπουλου. Ιδανικές για εκπαίδευση και επιβράβευση! Τα λειτουργικά σνακ Fit-Bits Protect υποστηρίζουν την άμυνα του δέρματος του ίδιου του σκύλου σας ενάντια στα τσιμπούρια και τους ψύλλους.</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>45893</id>
+<name>PLATINUM Αντιολισθητικό Μπωλ Μελαμίνης Για Φαγητό, Νερό Σκύλου 700ml</name>
+<link>https://platinumhellas.gr/katastima/platinum-dog-bowl-700-ml/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2023/06/PLATINUM-ΑΝΤΙΟΛΙΣΘΗΤΙΚΟ-ΜΠΩΛ-ΓΙΑ-ΦΑΓΗΤΟ-ΝΕΡΟ-ΣΚΥΛΟΥ-PLATINUMHELLAS.GR_.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος > Αξεσουάρ</category_path>
+<price_with_vat>19.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<quantity>15</quantity>
+<availability>in stock</availability>
+<description>Αντιολισθητικό μπωλ μελαμίνης με αφαιρούμενο εσωτερικό μπωλ για φαγητό και νερό σκύλου.</description>
+<condition>new</condition>
+</product>
+<product>
+<id>17429</id>
+<name>PLATINUM MENU Μαγειρευτή (FSG) Υγρή Τροφή Σκύλου, Ψάρι</name>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-pure-fish/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2023/05/PLATINUM-MENU-ΜΑΓΕΙΡΕΥΤΗ-ΥΓΡΗ-ΤΡΟΦΗ-ΣΚΥΛΟΥ-ΜΕ-ΦΡΕΣΚΟ-ΚΡΕΑΣ-ΛΕΥΚΟΣΑΡΚΩΝ-ΨΑΡΙΩΝ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>2.06</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740450</mpn>
+<gtin>4260208740450</gtin>
+<barcode>4260208740450</barcode>
+<availability>in stock</availability>
+<description>Η μαγειρευτή ( FSG ) υγρή τροφή σκύλου, με 83% φρέσκο κρέας ψαριών (πέστροφα, σαρδέλα, τόνος), χωρίς προσθήκη νερού και χωρίς σιτηρά, αποτελεί ένα πλήρες και ισορροπημένο γεύμα!</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+<variations>
+<variation>
+<variationid>44480</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-pure-fish/?attribute_pa_packaging-size=90-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>2.06</price_with_vat>
+<quantity>192</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44479</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-pure-fish/?attribute_pa_packaging-size=12-90-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>23.96</price_with_vat>
+<quantity>97</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44478</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-pure-fish/?attribute_pa_packaging-size=24-90-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>44.96</price_with_vat>
+<quantity>100</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44477</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-pure-fish/?attribute_pa_packaging-size=185-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>2.76</price_with_vat>
+<quantity>206</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44476</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-pure-fish/?attribute_pa_packaging-size=12-185-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>31.96</price_with_vat>
+<quantity>99</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44475</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-pure-fish/?attribute_pa_packaging-size=24-185-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>55.96</price_with_vat>
+<quantity>100</quantity>
+<availability>in stock</availability>
+</variation>
+</variations>
+</product>
+<product>
+<id>17393</id>
+<name>PLATINUM MENU Μαγειρευτή (FSG) Υγρή Τροφή Σκύλου, Κοτόπουλο</name>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-chicken/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2023/05/PLATINUM-MENU-ΜΑΓΕΙΡΕΥΤΗ-ΥΓΡΗ-ΤΡΟΦΗ-ΣΚΥΛΟΥ-ΜΕ-ΦΡΕΣΚΟ-ΚΡΕΑΣ-ΚΟΤΟΠΟΥΛΟΥ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>2.06</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740207</mpn>
+<gtin>4260208740207</gtin>
+<barcode>4260208740207</barcode>
+<availability>in stock</availability>
+<description>Η μαγειρευτή ( FSG ) υγρή τροφή σκύλου, με 83% φρέσκο κρέας κοτόπουλου, χωρίς προσθήκη νερού και χωρίς σιτηρά, αποτελεί ένα πλήρες και ισορροπημένο γεύμα!&amp;nbsp;</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+<variations>
+<variation>
+<variationid>44498</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-chicken/?attribute_pa_packaging-size=90-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>2.06</price_with_vat>
+<quantity>299</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44497</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-chicken/?attribute_pa_packaging-size=12-90-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>23.96</price_with_vat>
+<quantity>90</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44496</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-chicken/?attribute_pa_packaging-size=24-90-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>44.96</price_with_vat>
+<quantity>96</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44495</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-chicken/?attribute_pa_packaging-size=185-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>2.76</price_with_vat>
+<quantity>826</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44494</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-chicken/?attribute_pa_packaging-size=12-185-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>31.96</price_with_vat>
+<quantity>47</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44493</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-chicken/?attribute_pa_packaging-size=24-185-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>55.96</price_with_vat>
+<quantity>45</quantity>
+<availability>in stock</availability>
+</variation>
+</variations>
+</product>
+<product>
+<id>17453</id>
+<name>PLATINUM MENU Μαγειρευτή (FSG) Υγρή Τροφή Σκύλου, Ιβηρικό Χοιρινό &amp; Γαλοπούλα</name>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-iberico-turkey/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2023/05/PLATINUM-MENU-ΜΑΓΕΙΡΕΥΤΗ-ΥΓΡΗ-ΤΡΟΦΗ-ΣΚΥΛΟΥ-ΜΕ-ΦΡΕΣΚΟ-ΚΡΕΑΣ-ΙΒΗΡΙΚΟΥ-ΧΟΙΡΙΝΟΥ-ΚΑΙ-ΓΑΛΟΠΟΥΛΑΣ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>2.06</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740429</mpn>
+<gtin>4260208740429</gtin>
+<barcode>4260208740429</barcode>
+<availability>in stock</availability>
+<description>Η μαγειρευτή ( FSG ) υγρή τροφή σκύλου, με 83% φρέσκο κρέας γαλοπούλας και Ιβηρικού χοιρινού, χωρίς προσθήκη νερού και χωρίς σιτηρά, αποτελεί ένα πλήρες και ισορροπημένο γεύμα!&amp;nbsp;</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+<variations>
+<variation>
+<variationid>44468</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-iberico-turkey/?attribute_pa_packaging-size=90-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>2.06</price_with_vat>
+<quantity>256</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44467</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-iberico-turkey/?attribute_pa_packaging-size=12-90-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>23.96</price_with_vat>
+<quantity>-2</quantity>
+<availability>out of stock</availability>
+</variation>
+<variation>
+<variationid>44466</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-iberico-turkey/?attribute_pa_packaging-size=24-90-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>44.96</price_with_vat>
+<quantity>-1</quantity>
+<availability>out of stock</availability>
+</variation>
+<variation>
+<variationid>44465</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-iberico-turkey/?attribute_pa_packaging-size=185-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>2.76</price_with_vat>
+<quantity>802</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44464</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-iberico-turkey/?attribute_pa_packaging-size=12-185-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>31.96</price_with_vat>
+<quantity>45</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44463</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-iberico-turkey/?attribute_pa_packaging-size=24-185-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>55.96</price_with_vat>
+<quantity>40</quantity>
+<availability>in stock</availability>
+</variation>
+</variations>
+</product>
+<product>
+<id>17381</id>
+<name>PLATINUM MENU Μαγειρευτή (FSG) Υγρή Τροφή για Κουτάβια, Κοτόπουλο</name>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-puppy-chicken/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2023/05/PLATINUM-MENU-ΜΑΓΕΙΡΕΥΤΗ-ΥΓΡΗ-ΤΡΟΦΗ-ΓΙΑ-ΚΟΥΤΑΒΙΑ-ΜΕ-ΦΡΕΣΚΟ-ΚΟΤΟΠΟΥΛΟ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>2.06</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740597</mpn>
+<gtin>4260208740597</gtin>
+<barcode>4260208740597</barcode>
+<availability>in stock</availability>
+<description>Η μαγειρευτή ( FSG ) υγρή τροφή για κουτάβια, με 84% φρέσκο κρέας κοτόπουλου, χωρίς προσθήκη νερού και χωρίς σιτηρά, αποτελεί ένα πλήρες και ισορροπημένο γεύμα!</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+<variations>
+<variation>
+<variationid>44504</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-puppy-chicken/?attribute_pa_packaging-size=90-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>2.06</price_with_vat>
+<quantity>249</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44503</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-puppy-chicken/?attribute_pa_packaging-size=12-90-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>23.96</price_with_vat>
+<quantity>35</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44502</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-puppy-chicken/?attribute_pa_packaging-size=24-90-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>44.96</price_with_vat>
+<quantity>48</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44501</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-puppy-chicken/?attribute_pa_packaging-size=185-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>2.76</price_with_vat>
+<quantity>31</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44500</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-puppy-chicken/?attribute_pa_packaging-size=12-185-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>31.96</price_with_vat>
+<quantity>100</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44499</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-puppy-chicken/?attribute_pa_packaging-size=24-185-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>55.96</price_with_vat>
+<quantity>96</quantity>
+<availability>in stock</availability>
+</variation>
+</variations>
+</product>
+<product>
+<id>17441</id>
+<name>PLATINUM MENU Μαγειρευτή (FSG) Υγρή Τροφή Σκύλου, Μοσχάρι &amp; Κοτόπουλο</name>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-beef-chicken/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2023/05/PLATINUM-MENU-ΜΑΓΕΙΡΕΥΤΗ-ΥΓΡΗ-ΤΡΟΦΗ-ΣΚΥΛΟΥ-ΜΕ-ΦΡΕΣΚΟ-ΚΡΕΑΣ-ΜΟΣΧΑΡΙΟΥ-ΚΑΙ-ΚΟΤΟΠΟΥΛΟΥ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>2.06</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740405</mpn>
+<gtin>4260208740405</gtin>
+<barcode>4260208740405</barcode>
+<availability>in stock</availability>
+<description>Η μαγειρευτή ( FSG ) υγρή τροφή σκύλου, με 83% φρέσκο κρέας κοτόπουλου και μοσχαριού, χωρίς προσθήκη νερού και χωρίς σιτηρά, αποτελεί ένα πλήρες και ισορροπημένο γεύμα!</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+<variations>
+<variation>
+<variationid>44474</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-beef-chicken/?attribute_pa_packaging-size=90-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>2.06</price_with_vat>
+<quantity>293</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44473</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-beef-chicken/?attribute_pa_packaging-size=12-90-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>23.96</price_with_vat>
+<quantity>27</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44472</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-beef-chicken/?attribute_pa_packaging-size=24-90-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>44.96</price_with_vat>
+<quantity>24</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44471</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-beef-chicken/?attribute_pa_packaging-size=185-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>2.76</price_with_vat>
+<quantity>412</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44470</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-beef-chicken/?attribute_pa_packaging-size=12-185-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>31.96</price_with_vat>
+<quantity>44</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44469</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-beef-chicken/?attribute_pa_packaging-size=24-185-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>55.96</price_with_vat>
+<quantity>42</quantity>
+<availability>in stock</availability>
+</variation>
+</variations>
+</product>
+<product>
+<id>17405</id>
+<name>PLATINUM MENU Μαγειρευτή (FSG) Υγρή Τροφή Σκύλου, Γαλοπούλα &amp; Σολομός</name>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-turkey-salmon/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2023/05/PLATINUM-MENU-ΜΑΓΕΙΡΕΥΤΗ-ΥΓΡΗ-ΤΡΟΦΗ-ΣΚΥΛΟΥ-ΜΕ-ΦΡΕΣΚΟ-ΚΡΕΑΣ-ΓΑΛΟΠΟΥΛΑΣ-ΚΑΙ-ΣΟΛΟΜΟΥ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>2.06</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740320</mpn>
+<gtin>4260208740320</gtin>
+<barcode>4260208740320</barcode>
+<availability>in stock</availability>
+<description>Η μαγειρευτή ( FSG ) υγρή τροφή σκύλου, με 83% φρέσκο κρέας γαλοπούλας και σολομού, χωρίς προσθήκη νερού και χωρίς σιτηρά, αποτελεί ένα πλήρες και ισορροπημένο γεύμα!</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+<variations>
+<variation>
+<variationid>44492</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-turkey-salmon/?attribute_pa_packaging-size=90-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>2.06</price_with_vat>
+<quantity>289</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44491</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-turkey-salmon/?attribute_pa_packaging-size=12-90-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>23.96</price_with_vat>
+<quantity>37</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44490</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-turkey-salmon/?attribute_pa_packaging-size=24-90-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>44.96</price_with_vat>
+<quantity>41</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44489</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-turkey-salmon/?attribute_pa_packaging-size=185-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>2.76</price_with_vat>
+<quantity>595</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44488</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-turkey-salmon/?attribute_pa_packaging-size=12-185-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>31.96</price_with_vat>
+<quantity>39</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44487</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-turkey-salmon/?attribute_pa_packaging-size=24-185-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>55.96</price_with_vat>
+<quantity>43</quantity>
+<availability>in stock</availability>
+</variation>
+</variations>
+</product>
+<product>
+<id>17417</id>
+<name>PLATINUM MENU Μαγειρευτή (FSG) Υγρή Τροφή Σκύλου, Κοτόπουλο &amp; Ψάρι</name>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-fish-chicken/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2023/05/PLATINUM-MENU-ΜΑΓΕΙΡΕΥΤΗ-ΥΓΡΗ-ΤΡΟΦΗ-ΣΚΥΛΟΥ-ΜΕ-ΦΡΕΣΚΟ-ΚΡΕΑΣ-ΚΟΤΟΠΟΥΛΟΥ-ΚΑΙ-ΛΕΥΚΟΣΑΡΚΩΝ-ΨΑΡΙΩΝ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>2.06</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740306</mpn>
+<gtin>4260208740306</gtin>
+<barcode>4260208740306</barcode>
+<availability>in stock</availability>
+<description>Η μαγειρευτή ( FSG ) υγρή τροφή σκύλου, με 83% φρέσκο κρέας κοτόπουλου και ψαριού, χωρίς προσθήκη νερού και χωρίς σιτηρά, αποτελεί ένα πλήρες και ισορροπημένο γεύμα!</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+<variations>
+<variation>
+<variationid>44486</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-fish-chicken/?attribute_pa_packaging-size=90-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>2.06</price_with_vat>
+<quantity>215</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44485</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-fish-chicken/?attribute_pa_packaging-size=12-90-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>23.96</price_with_vat>
+<quantity>100</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44484</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-fish-chicken/?attribute_pa_packaging-size=24-90-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>44.96</price_with_vat>
+<quantity>100</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44483</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-fish-chicken/?attribute_pa_packaging-size=185-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>2.76</price_with_vat>
+<quantity>234</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44482</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-fish-chicken/?attribute_pa_packaging-size=12-185-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>31.96</price_with_vat>
+<quantity>100</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44481</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-fish-chicken/?attribute_pa_packaging-size=24-185-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>55.96</price_with_vat>
+<quantity>100</quantity>
+<availability>in stock</availability>
+</variation>
+</variations>
+</product>
+<product>
+<id>20037</id>
+<name>PLATINUM MENU Μαγειρευτή (FSG) Υγρή Τροφή Σκύλου, Πάπια &amp; Γαλοπούλα</name>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-duck-turkey/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2023/05/PLATINUM-MENU-ΜΑΓΕΙΡΕΥΤΗ-ΥΓΡΗ-ΤΡΟΦΗ-ΣΚΥΛΟΥ-ΜΕ-ΦΡΕΣΚΟ-ΚΡΕΑΣ-ΠΑΠΙΑΣ-ΚΑΙ-ΓΑΛΟΠΟΥΛΑΣ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος > Υγρή τροφή-μαγειρεμένο γεύμα</category_path>
+<price_with_vat>2.06</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740962</mpn>
+<gtin>4260208740962</gtin>
+<barcode>4260208740962</barcode>
+<availability>in stock</availability>
+<description>Η μαγειρευτή ( FSG ) υγρή τροφή σκύλου, με 83% φρέσκο κρέας πάπιας και γαλοπούλας, χωρίς προσθήκη νερού και χωρίς σιτηρά, αποτελεί ένα πλήρες και ισορροπημένο γεύμα!</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+<variations>
+<variation>
+<variationid>44462</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-duck-turkey/?attribute_pa_packaging-size=90-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>2.06</price_with_vat>
+<quantity>70</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44461</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-duck-turkey/?attribute_pa_packaging-size=12-90-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>23.96</price_with_vat>
+<quantity>41</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44460</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-duck-turkey/?attribute_pa_packaging-size=24-90-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>44.96</price_with_vat>
+<quantity>45</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44459</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-duck-turkey/?attribute_pa_packaging-size=185-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>2.76</price_with_vat>
+<quantity>72</quantity>
+<availability>in stock</availability>
+</variation>
+</variations>
+</product>
+<product>
+<variations>
+<variation>
+<variationid>44458</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-duck-turkey/?attribute_pa_packaging-size=12-185-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>31.96</price_with_vat>
+<quantity>-3</quantity>
+<availability>out of stock</availability>
+</variation>
+<variation>
+<variationid>44457</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-duck-turkey/?attribute_pa_packaging-size=24-185-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>55.96</price_with_vat>
+<quantity>-1</quantity>
+<availability>out of stock</availability>
+</variation>
+<variation>
+<variationid>44305</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-duck-turkey/?attribute_pa_packaging-size=36-375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>125.96</price_with_vat>
+<quantity>46</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44304</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-duck-turkey/?attribute_pa_packaging-size=24-375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>90.96</price_with_vat>
+<quantity>48</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44303</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-duck-turkey/?attribute_pa_packaging-size=12-375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>46.96</price_with_vat>
+<quantity>44</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44302</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-duck-turkey/?attribute_pa_packaging-size=375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>4.26</price_with_vat>
+<quantity>325</quantity>
+<availability>in stock</availability>
+</variation>
+</variations>
+</product>
+<product>
+<id>17524</id>
+<name>PLATINUM Fit-Sticks Μαγειρευτές Λιχουδιές Σκύλου, Κοτόπουλο &amp; Κουνέλι</name>
+<link>https://platinumhellas.gr/katastima/platinum-natural-fit-stick-chicken-rabbit-1x300gr/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2019/12/rabbit-1.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>7.99</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740542</mpn>
+<gtin>4260208740542</gtin>
+<barcode>4260208740542</barcode>
+<availability>in stock</availability>
+<description>Νόστιμες, θρεπτικές και εύπεπτες μαγειρευτές ( FSG ) λιχουδιές σκύλου σε ράβδους, με 76% φρέσκο κρέας κοτόπουλου και κουνελιού.</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>17533</id>
+<name>PLATINUM Fit-Sticks Μαγειρευτές Λιχουδιές Σκύλου, Κοτόπουλο &amp; Αρνί</name>
+<link>https://platinumhellas.gr/katastima/platinum-natural-fit-stick-chicken-lamp-1x300gr/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2019/12/fit-1.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>7.99</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740535</mpn>
+<gtin>4260208740535</gtin>
+<barcode>4260208740535</barcode>
+<availability>in stock</availability>
+<description>Νόστιμες, θρεπτικές και εύπεπτες μαγειρευτές ( FSG ) λιχουδιές σκύλου σε ράβδους, με 76% φρέσκο κρέας αρνιού και κοτόπουλου.</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<variations>
+<variation>
+<variationid>44328</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-fish-chicken/?attribute_pa_packaging-size=36-375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>125.96</price_with_vat>
+<quantity>100</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44327</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-fish-chicken/?attribute_pa_packaging-size=24-375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>90.96</price_with_vat>
+<quantity>99</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44326</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-fish-chicken/?attribute_pa_packaging-size=12-375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>46.96</price_with_vat>
+<quantity>99</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44325</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-fish-chicken/?attribute_pa_packaging-size=375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>4.26</price_with_vat>
+<quantity>226</quantity>
+<availability>in stock</availability>
+</variation>
+</variations>
+</product>
+<product>
+<variations>
+<variation>
+<variationid>44316</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-pure-fish/?attribute_pa_packaging-size=36-375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>125.96</price_with_vat>
+<quantity>50</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44315</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-pure-fish/?attribute_pa_packaging-size=24-375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>90.96</price_with_vat>
+<quantity>50</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44314</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-pure-fish/?attribute_pa_packaging-size=12-375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>46.96</price_with_vat>
+<quantity>47</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44313</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-pure-fish/?attribute_pa_packaging-size=375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>4.26</price_with_vat>
+<quantity>225</quantity>
+<availability>in stock</availability>
+</variation>
+</variations>
+</product>
+<product>
+<variations>
+<variation>
+<variationid>44292</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-puppy-chicken/?attribute_pa_packaging-size=36-375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>125.96</price_with_vat>
+<quantity>50</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44291</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-puppy-chicken/?attribute_pa_packaging-size=24-375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>90.96</price_with_vat>
+<quantity>49</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44290</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-puppy-chicken/?attribute_pa_packaging-size=12-375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>46.96</price_with_vat>
+<quantity>45</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44289</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-puppy-chicken/?attribute_pa_packaging-size=375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>4.26</price_with_vat>
+<quantity>71</quantity>
+<availability>in stock</availability>
+</variation>
+</variations>
+</product>
+<product>
+<variations>
+<variation>
+<variationid>44279</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-beef-chicken/?attribute_pa_packaging-size=36-375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>125.96</price_with_vat>
+<quantity>49</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44278</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-beef-chicken/?attribute_pa_packaging-size=24-375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>90.96</price_with_vat>
+<quantity>46</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44277</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-beef-chicken/?attribute_pa_packaging-size=12-375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>46.96</price_with_vat>
+<quantity>28</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44276</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-beef-chicken/?attribute_pa_packaging-size=375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>4.26</price_with_vat>
+<quantity>448</quantity>
+<availability>in stock</availability>
+</variation>
+</variations>
+</product>
+<product>
+<variations>
+<variation>
+<variationid>44266</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-chicken/?attribute_pa_packaging-size=36-375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>125.96</price_with_vat>
+<quantity>38</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44265</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-chicken/?attribute_pa_packaging-size=24-375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>90.96</price_with_vat>
+<quantity>46</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44264</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-chicken/?attribute_pa_packaging-size=12-375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>46.96</price_with_vat>
+<quantity>39</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44263</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-chicken/?attribute_pa_packaging-size=375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>4.26</price_with_vat>
+<quantity>357</quantity>
+<availability>in stock</availability>
+</variation>
+</variations>
+</product>
+<product>
+<variations>
+<variation>
+<variationid>44253</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-iberico-turkey/?attribute_pa_packaging-size=36-375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>125.96</price_with_vat>
+<quantity>47</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44252</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-iberico-turkey/?attribute_pa_packaging-size=24-375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>90.96</price_with_vat>
+<quantity>50</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44251</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-iberico-turkey/?attribute_pa_packaging-size=12-375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>46.96</price_with_vat>
+<quantity>46</quantity>
+<availability>in stock</availability>
+</variation>
+<variation>
+<variationid>44250</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-iberico-turkey/?attribute_pa_packaging-size=375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>4.26</price_with_vat>
+<quantity>233</quantity>
+<availability>in stock</availability>
+</variation>
+</variations>
+</product>
+<product>
+<variations>
+<variation>
+<variationid>44167</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-turkey-salmon/?attribute_pa_packaging-size=36-375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>125.96</price_with_vat>
+<quantity>0</quantity>
+<availability>out of stock</availability>
+</variation>
+<variation>
+<variationid>44166</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-turkey-salmon/?attribute_pa_packaging-size=24-375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>90.96</price_with_vat>
+<quantity>0</quantity>
+<availability>out of stock</availability>
+</variation>
+<variation>
+<variationid>44165</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-turkey-salmon/?attribute_pa_packaging-size=12-375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>46.96</price_with_vat>
+<quantity>0</quantity>
+<availability>out of stock</availability>
+</variation>
+<variation>
+<variationid>44164</variationid>
+<link>https://platinumhellas.gr/katastima/platinum-natural-menu-turkey-salmon/?attribute_pa_packaging-size=375-gr&amp;utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<price_with_vat>4.26</price_with_vat>
+<quantity>294</quantity>
+<availability>in stock</availability>
+</variation>
+</variations>
+</product>
+<product>
+<id>17569</id>
+<name>PLATINUM ADULT Quattro Συνδυασμός Γεύσεων Αρνί, Ιβηρικό Χοιρινό, Κοτόπουλο &amp; Μοσχάρι</name>
+<link>https://platinumhellas.gr/katastima/enilika-skylia-adult-quattro-1-5-kg/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2019/12/PLATINUM-ΣΥΝΔΥΑΣΜΟΣ-ΓΕΥΣΕΩΝ-ΜΑΓΕΙΡΕΥΤΗΣ-ΞΗΡΑΣ-ΤΡΟΦΗΣ-ADULT-DUO-TRIO-QUATTRO-PLATINUMHELLAS.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>71.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>74507573775341</mpn>
+<gtin>74507573775341</gtin>
+<barcode>74507573775341</barcode>
+<availability>in stock</availability>
+<description>Συνδυασμός γεύσεων από 4 μονοπροτεϊνικές , μαγειρευτές ( FSG ) ξηρές τροφές ενήλικου σκύλου (Αρνί, Ιβηρικό Χοιρινό, Κοτόπουλο και Μοσχάρι), χωρίς γλουτένη , με 70% φρέσκο κρέας αρνί, Ιβηρικό χοιρινό, κοτόπουλο και μοσχάρι, με συστατικά κατάλληλα για ανθρώπινη κατανάλωση. *Οι απολαυστικές κροκέτες Platinum χρειάζεται να διατηρούνται πάντα στην καλά κλεισμένη αρχική τους συσκευασία. Έτσι οι μαλακές μασώμενες κροκέτες θα παραμένουν φρέσκες μέχρι την τελευταία μπουκιά και προστατευμένες από οξείδωση, βακτήρια, μύκητες, διατηρώντας παράλληλα την ασύγκριτη γευστικότητα και θρεπτικότητά τους.</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>17560</id>
+<name>PLATINUM ADULT Duo Συνδυασμός Γεύσεων Αρνί &amp; Ιβηρικό Χοιρινό</name>
+<link>https://platinumhellas.gr/katastima/enilika-skylia-adult-duo-1-5-kg-iviriko-kreas-1-5-kg-arni/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2019/12/PLATINUM-ΣΥΝΔΥΑΣΜΟΣ-ΓΕΥΣΕΩΝ-ΜΑΓΕΙΡΕΥΤΗΣ-ΞΗΡΑΣ-ΤΡΟΦΗΣ-ADULT-DUO-TRIO-QUATTRO-PLATINUMHELLAS.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>45.56</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>7450757272237</mpn>
+<gtin>7450757272237</gtin>
+<barcode>7450757272237</barcode>
+<availability>in stock</availability>
+<description>Συνδυασμός γεύσεων από 2 μονοπροτεϊνικές , μαγειρευτές ( FSG ) ξηρές τροφές ενήλικου σκύλου (Αρνί και Ιβηρικό Χοιρινό), χωρίς γλουτένη , με 70% φρέσκο κρέας αρνί και Ιβηρικό χοιρινό, με συστατικά κατάλληλα για ανθρώπινη κατανάλωση. *Οι απολαυστικές κροκέτες Platinum χρειάζεται να διατηρούνται πάντα στην καλά κλεισμένη αρχική τους συσκευασία. Έτσι οι μαλακές μασώμενες κροκέτες θα παραμένουν φρέσκες μέχρι την τελευταία μπουκιά και προστατευμένες από οξείδωση, βακτήρια, μύκητες, διατηρώντας παράλληλα την ασύγκριτη γευστικότητα και θρεπτικότητά τους.</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>17559</id>
+<name>PLATINUM ADULT Duo Συνδυασμός Γεύσεων Αρνί &amp; Κοτόπουλο</name>
+<link>https://platinumhellas.gr/katastima/enilika-skylia-adult-duo-1-5-kg-kotopoulo-1-5-kg-arni/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2019/12/lamb_chi_combo.png</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>43.66</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>7450757974964</mpn>
+<gtin>7450757974964</gtin>
+<barcode>7450757974964</barcode>
+<availability>in stock</availability>
+<description>Συνδυασμός γεύσεων από 2 μονοπροτεϊνικές , μαγειρευτές ( FSG ) ξηρές τροφές ενήλικου σκύλου (Αρνί και Κοτόπουλο), χωρίς γλουτένη , με 70% φρέσκο κρέας αρνί και κοτόπουλο, με συστατικά κατάλληλα για ανθρώπινη κατανάλωση. *Οι απολαυστικές κροκέτες Platinum χρειάζεται να διατηρούνται πάντα στην καλά κλεισμένη αρχική τους συσκευασία. Έτσι οι μαλακές μασώμενες κροκέτες θα παραμένουν φρέσκες μέχρι την τελευταία μπουκιά και προστατευμένες από οξείδωση, βακτήρια, μύκητες, διατηρώντας παράλληλα την ασύγκριτη γευστικότητα και θρεπτικότητά τους.</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>17552</id>
+<name>PLATINUM ADULT Duo Συνδυασμός Γεύσεων Ιβηρικό Χοιρινό &amp; Κοτόπουλο</name>
+<link>https://platinumhellas.gr/katastima/enilika-skylia-adult-duo-1-5-kg-iviriko-kreas-1-5-kg-kotopoulo/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2019/12/iberico_chicken_combo.png</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>37.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>7450757675632</mpn>
+<gtin>7450757675632</gtin>
+<barcode>7450757675632</barcode>
+<availability>in stock</availability>
+<description>Συνδυασμός γεύσεων από 2 μονοπροτεϊνικές , μαγειρευτές ( FSG ) ξηρές τροφές ενήλικου σκύλου (Ιβηρικό Χοιρινό και Κοτόπουλο), χωρίς γλουτένη , με 70% φρέσκο κρέας Ιβηρικό χοιρινό και κοτόπουλο, με συστατικά κατάλληλα για ανθρώπινη κατανάλωση. *Οι απολαυστικές κροκέτες Platinum χρειάζεται να διατηρούνται πάντα στην καλά κλεισμένη αρχική τους συσκευασία. Έτσι οι μαλακές μασώμενες κροκέτες θα παραμένουν φρέσκες μέχρι την τελευταία μπουκιά και προστατευμένες από οξείδωση, βακτήρια, μύκητες, διατηρώντας παράλληλα την ασύγκριτη γευστικότητα και θρεπτικότητά τους.</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>17568</id>
+<name>PLATINUM ADULT Trio Συνδυασμός Γεύσεων Αρνί, Ιβηρικό Χοιρινό &amp; Κοτόπουλο</name>
+<link>https://platinumhellas.gr/katastima/enilika-skylia-adult-trio-15-kg/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2019/12/PLATINUM-ΣΥΝΔΥΑΣΜΟΣ-ΓΕΥΣΕΩΝ-ΜΑΓΕΙΡΕΥΤΗΣ-ΞΗΡΑΣ-ΤΡΟΦΗΣ-ADULT-DUO-TRIO-QUATTRO-PLATINUMHELLAS.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>58.46</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>7450757488478</mpn>
+<gtin>7450757488478</gtin>
+<barcode>7450757488478</barcode>
+<availability>in stock</availability>
+<description>Συνδυασμός γεύσεων από 3 μονοπροτεϊνικές , μαγειρευτές ( FSG ) ξηρές τροφές ενήλικου σκύλου (Αρνί, Ιβηρικό Χοιρινό και Κοτόπουλο), χωρίς γλουτένη , με 70% φρέσκο κρέας αρνί, Ιβηρικό χοιρινό και κοτόπουλο, με συστατικά κατάλληλα για ανθρώπινη κατανάλωση. *Οι απολαυστικές κροκέτες Platinum χρειάζεται να διατηρούνται πάντα στην καλά κλεισμένη (ιδανικά με το κλιπ Platinum) αρχική τους συσκευασία. Έτσι οι μαλακές μασώμενες κροκέτες θα παραμένουν φρέσκες μέχρι την τελευταία μπουκιά και προστατευμένες από οξείδωση, βακτήρια, μύκητες, διατηρώντας παράλληλα την ασύγκριτη γευστικότητα και θρεπτικότητά τους.</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>17355</id>
+<name>PLATINUM PUPPY Κοτόπουλο Μαγειρευτή (FSG) Ξηρά Τροφή για Κουτάβια</name>
+<link>https://platinumhellas.gr/katastima/platinum-puppy-chicken-koutavia/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2019/12/PLATINUM-PUPPY-CHICKEN-ΜΑΓΕΙΡΕΥΤΗ-ΞΗΡΑ-ΤΡΟΦΗ-ΓΙΑ-ΚΟΥΤΑΒΙΑ-ΜΕ-ΦΡΕΣΚΟ-ΚΡΕΑΣ-ΚΟΤΟΠΟΥΛΟΥ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>19.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740054</mpn>
+<gtin>4260208740054</gtin>
+<barcode>4260208740054</barcode>
+<availability>in stock</availability>
+<description>Platinum Puppy Chicken μαγειρευτή (FSG) ξηρά τροφή με 73% φρέσκο κοτόπουλο και ρύζι ως ήπια πηγή υδατανθράκων. Ιδανική για την υγιή ανάπτυξη κουταβιών , με μαλακή, μασώμενη υφή , δεν πρήζεται στο στομάχι και είναι ιδιαίτερα νόστιμη &amp; εύπεπτη . ✓ Κατάλληλη για κουτάβια όλων των φυλών από απογαλακτισμό έως ενηλικίωση (μίνι κροκέτα ~0,6 × 1,1 εκ.) ✓ Πλούσια σε ζωικές πρωτεΐνες – υποστηρίζει μυϊκή &amp; σκελετική ανάπτυξη ✓ Χωρίς γλουτένη – φιλική στο πεπτικό, κατάλληλη για ευαισθησίες</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>17312</id>
+<name>PLATINUM ADULT Μοσχάρι Μαγειρευτή (FSG) Ξηρά Τροφή Σκύλου</name>
+<link>https://platinumhellas.gr/katastima/platinum-beef-potato-mosxari-patata/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2019/12/PLATINUM-ADULT-BEEF-ΜΑΓΕΙΡΕΥΤΗ-ΞΗΡΑ-ΤΡΟΦΗ-ΣΚΥΛΟΥ-ΜΕ-ΦΡΕΣΚΟ-ΚΡΕΑΣ-ΜΟΣΧΑΡΙΟΥ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>20.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740672</mpn>
+<gtin>4260208740672</gtin>
+<barcode>4260208740672</barcode>
+<availability>in stock</availability>
+<description>Platinum Adult Beef μαγειρευτή (FSG) ξηρά τροφή με 70% φρέσκο μοσχάρι και πατάτα αντί για σιτηρά. Εξαιρετικά νόστιμη , εύπεπτη και μαλακή στη σύσταση. Δεν πρήζεται στο στομάχι και προάγει την οδοντική υγιεινή . ✓ Ιδανική για ενήλικους σκύλους όλων των φυλών &amp; μεγεθών (κανονική κροκέτα ~1 × 1,5 εκ.) ✓ Με πατάτα αντί για δημητριακά – κατάλληλη για ευαίσθητο στομάχι ✓ Χωρίς γλουτένη, χωρίς σιτηρά – υψηλή αφομοίωση &amp; μειωμένος κίνδυνος αλλεργιών</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>17275</id>
+<name>PLATINUM ADULT Κοτόπουλο Μαγειρευτή (FSG) Ξηρά Τροφή Σκύλου</name>
+<link>https://platinumhellas.gr/katastima/platinum-adult-chicken-kotopoulo/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2019/12/PLATINUM-ADULT-CHICKEN-ΜΑΓΕΙΡΕΥΤΗ-ΞΗΡΑ-ΤΡΟΦΗ-ΣΚΥΛΟΥ-ΜΕ-ΦΡΕΣΚΟ-ΚΡΕΑΣ-ΚΟΤΟΠΟΥΛΟΥ-5KG.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>19.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740047</mpn>
+<gtin>4260208740047</gtin>
+<barcode>4260208740047</barcode>
+<availability>in stock</availability>
+<description>Platinum Adult Chicken μαγειρευτή (FSG) ξηρά τροφή με 1ο συστατικό το φρέσκο κοτόπουλο (70%) . Εξαιρετικά νόστιμη &amp; εύπεπτη , με μαλακή, μαστιχωτή υφή. Δεν πρήζεται στο στομάχι και προωθεί την οδοντική υγιεινή (δεν βλάπτει σμάλτο/ούλα). ✓ Για ενήλικους σκύλους όλων των φυλών &amp; μεγεθών (κανονική κροκέτα ~1 × 1,5 εκ.) ✓ Χωρίς γλουτένη – υψηλή αφομοίωση &amp; θρεπτικότητα ✓ Μαγείρεμα στους χυμούς του κρέατος (FSG) για ανώτερη γεύση &amp; πεπτικότητα</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>17296</id>
+<name>PLATINUM ADULT Ιβηρικό Μαγειρευτή (FSG) Ξηρά Τροφή Σκύλου</name>
+<link>https://platinumhellas.gr/katastima/platinum-iberico-greens-ibiriko-laxanika/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2019/12/PLATINUM-ADULT-IBERICO-ΜΑΓΕΙΡΕΥΤΗ-ΞΗΡΑ-ΤΡΟΦΗ-ΣΚΥΛΟΥ-ΜΕ-ΦΡΕΣΚΟ-ΚΡΕΑΣ-ΙΒΗΡΙΚΟΥ-ΧΟΙΡΙΝΟΥ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>20.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740184</mpn>
+<gtin>4260208740184</gtin>
+<barcode>4260208740184</barcode>
+<availability>in stock</availability>
+<description>Platinum Adult Iberico μαγειρευτή (FSG) ξηρά τροφή με 70% φρέσκο Ιβηρικό χοιρινό και λαχανικά ως φυσική πηγή ινών &amp; θρεπτικών. Εξαιρετικά νόστιμη , εύπεπτη και μαλακή . Δεν πρήζεται στο στομάχι και προάγει την οδοντική υγιεινή . ✓ Για ενήλικους σκύλους όλων των φυλών &amp; μεγεθών (κανονική κροκέτα ~1 × 1,5 εκ.) ✓ Με λαχανικά – φυσικές ίνες &amp; αντιοξειδωτικά για ισορροπημένη διατροφή ✓ Χωρίς γλουτένη, χωρίς σιτηρά – ιδανική για σκύλους με ευαισθησίες</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>27569</id>
+<name>PLATINUM VETACTIVE Hypoallergenic Μαγειρευτή (FSG) Ξηρά Τροφή Σκύλου</name>
+<link>https://platinumhellas.gr/katastima/platinum-vetactive-hypoallergenic/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2021/10/trockennahrung-vetactive-hund-hypo-iberico12.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>26.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260646190176</mpn>
+<gtin>4260646190176</gtin>
+<barcode>4260646190176</barcode>
+<availability>in stock</availability>
+<description>Κλινική &amp; Υποαλλεργική μαγειρευτή ξηρά τροφή σκύλου ( FSG ) χωρίς σιτηρά , με 70% φρέσκο κρέας Ιβηρικού Χοιρινού, κατάλληλη για σκύλους με ατοπική δερματίτιδα, αλλεργίες, τριχόπτωση, δυσανεξίες και δερματικά. *Οι απολαυστικές κροκέτες Platinum χρειάζεται να διατηρούνται πάντα στην καλά κλεισμένη αρχική τους συσκευασία. Έτσι οι μαλακές μασώμενες κροκέτες θα παραμένουν φρέσκες μέχρι την τελευταία μπουκιά και προστατευμένες από οξείδωση, βακτήρια, μύκητες, διατηρώντας παράλληλα την ασύγκριτη γευστικότητα και θρεπτικότητά τους. *Η Platinum Vetactive Hypoallergenic είναι διαθέσιμη σε νέα ανανεωμένη συσκευασία με zip που ξανακλείνει! &amp;nbsp;</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>26045</id>
+<name>PLATINUM VETACTIVE Light Μαγειρευτή (FSG) Ξηρά Τροφή Παχύσαρκου Σκύλου</name>
+<link>https://platinumhellas.gr/katastima/platinum-vetactive-light/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2021/07/trockennahrung-vetactive-hund-light-chicken13.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος > Ξηρές Τροφές Μαγειρευτές (FSG) > Ενήλικα ή/και Στειρωμένα Σκυλιά</category_path>
+<price_with_vat>23.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260646190022</mpn>
+<gtin>4260646190022</gtin>
+<barcode>4260646190022</barcode>
+<availability>in stock</availability>
+<description>Κλινική μαγειρευτή ξηρά τροφή ( FSG ) για σκύλους υπέρβαρους ή/και με πρόβλημα στο πάγκρεας, χωρίς γλουτένη , με 70% φρέσκο κρέας κοτόπουλου και συστατικά κατάλληλα για ανθρώπινη κατανάλωση. *Οι απολαυστικές κροκέτες Platinum χρειάζεται να διατηρούνται πάντα στην καλά κλεισμένη αρχική τους συσκευασία. Έτσι οι μαλακές μασώμενες κροκέτες θα παραμένουν φρέσκες μέχρι την τελευταία μπουκιά και προστατευμένες από οξείδωση, βακτήρια, μύκητες, διατηρώντας παράλληλα την ασύγκριτη γευστικότητα και θρεπτικότητά τους.</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>26013</id>
+<name>PLATINUM VETACTIVE Senior Μαγειρευτή (FSG) Ξηρά Τροφή Ηλικιωμένου Σκύλου</name>
+<link>https://platinumhellas.gr/katastima/platinum-vetactive-senior/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2021/07/trockennahrung-vetactive-hund-senior-chicken12.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος > Ξηρές Τροφές Μαγειρευτές (FSG) > Ενήλικα ή/και Στειρωμένα Σκυλιά > Ηλικιωμένα Σκυλιά</category_path>
+<price_with_vat>23.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260646190015</mpn>
+<gtin>4260646190015</gtin>
+<barcode>4260646190015</barcode>
+<availability>in stock</availability>
+<description>Μαγειρευτή κλινική ξηρά τροφή ( FSG ) για ηλικιωμένους σκύλους, χωρίς γλουτένη , με 70% φρέσκο κρέας κοτόπουλου, με συστατικά κατάλληλα για ανθρώπινη κατανάλωση. *Οι απολαυστικές κροκέτες Platinum χρειάζεται να διατηρούνται πάντα στην καλά κλεισμένη αρχική τους συσκευασία. Έτσι οι μαλακές μασώμενες κροκέτες θα παραμένουν φρέσκες μέχρι την τελευταία μπουκιά και προστατευμένες από οξείδωση, βακτήρια, μύκητες, διατηρώντας παράλληλα την ασύγκριτη γευστικότητα και θρεπτικότητά τους. &amp;nbsp;</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>33285</id>
+<name>PLATINUM Meatcrisp Adult Chicken Αποξηραμένη Ξηρά Τροφή για Ενήλικες Γάτες με 83% Φρέσκο Κοτόπουλο</name>
+<link>https://platinumhellas.gr/katastima/meatcrisp-adult-chicken/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2024/01/PLATINUM-MEATCRISP-ADULT-FISH-ΑΠΟΞΗΡΑΜΕΝΗ-ΞΗΡΑ-ΤΡΟΦΗ-ΓΙΑ-ΕΝΗΛΙΚΕΣ-ΓΑΤΕΣ-ΜΕ-83-ΦΡΕΣΚΟ-ΚΡΕΑΣ-ΚΟΤΟΠΟΥΛΟΥ-PLATINUM-HELLAS.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Όλα τα Προϊόντα</category_path>
+<price_with_vat>7.60</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<availability>in stock</availability>
+<description>Αποξηραμένη &amp; πεντανόστιμη ξηρά τροφή για ενήλικες γάτες, με 83% φρέσκο κοτόπουλο, ταυρίνη, χωρίς γλουτένη, χωρίς ενισχυτικά γεύσης!</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>33295</id>
+<name>PLATINUM Meatcrisp Sterilised Chicken Αποξηραμένη Ξηρά Τροφή για Στειρωμένες Γάτες με 83% Φρέσκο Κοτόπουλο</name>
+<link>https://platinumhellas.gr/katastima/meat-crisp-sterilized-chicken/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2022/07/PLATINUM-MEATCRISP-STERILIZED-CHICKEN-ΑΠΟΞΗΡΑΜΕΝΗ-ΞΗΡΑ-ΤΡΟΦΗ-ΓΙΑ-ΣΤΕΙΡΩΜΕΝΕΣ-ΓΑΤΕΣ-ΜΕ-83-ΦΡΕΣΚΟ-ΚΡΕΑΣ-ΚΟΤΟΠΟΥΛΟΥ-PLATINUM-HELLAS.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Όλα τα Προϊόντα</category_path>
+<price_with_vat>7.60</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<availability>in stock</availability>
+<description>Αποξηραμένη &amp; πεντανόστιμη ξηρά τροφή για στειρωμένες γάτες, με 83% φρέσκο κοτόπουλο, ταυρίνη, χωρίς γλουτένη, χωρίς ενισχυτικά γεύσης! &amp;nbsp;</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>33305</id>
+<name>PLATINUM Meatcrisp Kitten Chicken Αποξηραμένη Ξηρά Τροφή για Γατάκια με 83% Φρέσκο Κοτόπουλο</name>
+<link>https://platinumhellas.gr/katastima/platinum-meat-crisp-kitten-chicken/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2022/07/PLATINUM-MEATCRISP-KITTEN-CHICKEN-ΑΠΟΞΗΡΑΜΕΝΗ-ΞΗΡΑ-ΤΡΟΦΗ-ΓΙΑ-ΓΑΤΑΚΙΑ-ΜΕ-83-ΦΡΕΣΚΟ-ΚΡΕΑΣ-ΚΟΤΟΠΟΥΛΟΥ-PLATINUM-HELLAS.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Γάτα</category_path>
+<price_with_vat>8.00</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<availability>in stock</availability>
+<description>Αποξηραμένη &amp; πεντανόστιμη ξηρά τροφή για γατάκια, με 83% φρέσκο κοτόπουλο, ταυρίνη, χωρίς γλουτένη, χωρίς ενισχυτικά γεύσης! &amp;nbsp;</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>17328</id>
+<name>PLATINUM ADULT Αρνί Μαγειρευτή (FSG) Ξηρά Τροφή Σκύλου</name>
+<link>https://platinumhellas.gr/katastima/platinum-lamb-rice-arni-ryzi/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2019/12/PLATINUM-ADULT-LAMB-ΜΑΓΕΙΡΕΥΤΗ-ΞΗΡΑ-ΤΡΟΦΗ-ΣΚΥΛΟΥ-ΜΕ-ΦΡΕΣΚΟ-ΚΡΕΑΣ-ΑΡΝΙΟΥ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>26.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740061</mpn>
+<gtin>4260208740061</gtin>
+<barcode>4260208740061</barcode>
+<availability>in stock</availability>
+<description>Platinum Adult Lamb μαγειρευτή (FSG) ξηρά τροφή με 70% φρέσκο αρνί και ρύζι ως ήπια, εύπεπτη πηγή υδατανθράκων. Εξαιρετικά νόστιμη , εύπεπτη και μαλακή στη σύσταση. Δεν πρήζεται στο στομάχι και προάγει την οδοντική υγιεινή . ✓ Ιδανική για ενήλικους σκύλους όλων των φυλών &amp; μεγεθών (κανονική κροκέτα ~1 × 1,5 εκ.) ✓ Με ρύζι – ήπια πηγή ενέργειας, κατάλληλη για ευαίσθητο στομάχι ✓ Χωρίς γλουτένη – υψηλή αφομοίωση &amp; μειωμένος κίνδυνος αλλεργιών</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>35442</id>
+<name>PLATINUM Υποαλλεργικό Πακέτο Γνωριμίας Ενήλικου Σκύλου</name>
+<link>https://platinumhellas.gr/katastima/platinum-hypoallergenic-package-iberico-1-5kg/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2022/12/PLATINUM-ΥΠΟΑΛΛΕΡΓΙΚΟ-ΠΑΚΕΤΟ-ΓΝΩΡΙΜΙΑΣ-ΜΑΓΕΙΡΕΥΤΩΝ-ΤΡΟΦΩΝ-ΛΙΧΟΥΔΙΩΝ-ΣΚΥΛΟΥ-ΙΒΗΡΙΚΟ-ΧΟΙΡΙΝΟ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Όλα τα Προϊόντα</category_path>
+<price_with_vat>39.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<quantity>0</quantity>
+<availability>out of stock</availability>
+<description>Υποαλλεργικό πακέτο γνωριμίας για ενήλικους σκύλους, με 1 x 1.5kg PLATINUM ADULT (Ιβηρικό Χοιρινό) , 3 x 375 gr PLATINUM MENU (Γαλοπούλα, Σολομός, Πάπια, Ιβηρικό Χοιρινό), 1 x 300gr PLATINUM Fit-Sticks (Κοτόπουλο και Κουνέλι), 1 καπάκι menu και 1 δοσομετρητή .</description>
+<condition>new</condition>
+<sale_price>39.96</sale_price>
+</product>
+<product>
+<id>35441</id>
+<name>PLATINUM Γκουρμέ Πακέτο Γνωριμίας Ενήλικου Σκύλου</name>
+<link>https://platinumhellas.gr/katastima/platinum-gourmet-package-lamb-1-5kg/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2022/12/PLATINUM-ΑΠΟΛΑΥΣΤΙΚΟ-ΠΑΚΕΤΟ-ΓΝΩΡΙΜΙΑΣ-ΜΑΓΕΙΡΕΥΤΩΝ-ΤΡΟΦΩΝ-ΛΙΧΟΥΔΙΩΝ-ΣΚΥΛΟΥ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Όλα τα Προϊόντα</category_path>
+<price_with_vat>44.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<quantity>49</quantity>
+<availability>in stock</availability>
+<description>Γκουρμέ πακέτο γνωριμίας για ενήλικους σκύλους, με 1 x 1.5kg PLATINUM ADULT (Αρνί) , 3 x 375 gr PLATINUM MENU (Κοτόπουλο, Μοσχάρι, Ιβηρικό Χοιρινό, Γαλοπούλα), 1 x 300gr PLATINUM Fit-Sticks (Κοτόπουλο και Κουνέλι), 1 καπάκι menu και 1 δοσομετρητή .</description>
+<condition>new</condition>
+<sale_price>44.96</sale_price>
+</product>
+<product>
+<id>35439</id>
+<name>PLATINUM Απολαυστικό Πακέτο Γνωριμίας Ενήλικου Σκύλου</name>
+<link>https://platinumhellas.gr/katastima/platinum-bestseller-package-beef-1-5kg/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2022/12/PLATINUM-ΑΠΟΛΑΥΣΤΙΚΟ-ΠΑΚΕΤΟ-ΓΝΩΡΙΜΙΑΣ-ΜΑΓΕΙΡΕΥΤΩΝ-ΤΡΟΦΩΝ-ΛΙΧΟΥΔΙΩΝ-ΣΚΥΛΟΥ-1.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Όλα τα Προϊόντα</category_path>
+<price_with_vat>40.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<quantity>50</quantity>
+<availability>in stock</availability>
+<description>Απολαυστικό πακέτο γνωριμίας για ενήλικους σκύλους, με 1 x 1.5kg PLATINUM ADULT (Μοσχάρι) , 3 x 375 gr PLATINUM MENU (Σολομός, Μοσχάρι, Ιβηρικό Χοιρινό, Γαλοπούλα), 1 x 300gr PLATINUM Fit-Sticks (Κοτόπουλο και Κουνέλι), 1 καπάκι menu και 1 δοσομετρητή .</description>
+<condition>new</condition>
+<sale_price>40.96</sale_price>
+</product>
+<product>
+<id>35433</id>
+<name>PLATINUM Δημοφιλές Πακέτο Γνωριμίας Ενήλικου Σκύλου</name>
+<link>https://platinumhellas.gr/katastima/platinum-bestseller-package-chicken-1-5kg/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2022/12/PLATINUM-ΔΗΜΟΦΙΛΕΣ-ΠΑΚΕΤΟ-ΓΝΩΡΙΜΙΑΣ-ΜΑΓΕΙΡΕΥΤΩΝ-ΤΡΟΦΩΝ-ΛΙΧΟΥΔΙΩΝ-ΣΚΥΛΟΥ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Όλα τα Προϊόντα</category_path>
+<price_with_vat>36.56</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>7450757777726</mpn>
+<gtin>7450757777726</gtin>
+<barcode>7450757777726</barcode>
+<quantity>43</quantity>
+<availability>in stock</availability>
+<description>Δημοφιλές πακέτο γνωριμίας για ενήλικους σκύλους, με 1 x 1.5kg PLATINUM ADULT (Κοτόπουλο) , 3 x 375 gr PLATINUM MENU (Κοτόπουλο, Ψάρι), 1 x 300gr PLATINUM Fit-Sticks (Κοτόπουλο και Κουνέλι), 1 καπάκι menu και 1 δοσομετρητή .</description>
+<condition>new</condition>
+<sale_price>36.56</sale_price>
+</product>
+<product>
+<id>35432</id>
+<name>PLATINUM ADULT Mix Menu Μαγειρευτών (FSG) Υγρών Τροφών Σκύλου 24 x 375gr - Συνδυασμός 1</name>
+<link>https://platinumhellas.gr/katastima/platinum-adult-mix-menu-chicken-beef-duck-iberico-fish-24-375-gr/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2022/09/PLATINUM-MIX-ΜΑΓΕΙΡΕΜΕΝΕΣ-ΥΓΡΕΣ-ΤΡΟΦΕΣ-ΣΚΥΛΟΥ-ΜΕ-ΦΡΕΣΚΟ-ΚΡΕΑΣ-12-ΣΥΣΚΕΥΑΣΙΕΣ-DOGGER.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος > Υγρή τροφή-μαγειρεμένο γεύμα</category_path>
+<price_with_vat>90.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740983</mpn>
+<gtin>4260208740983</gtin>
+<barcode>4260208740983</barcode>
+<quantity>50</quantity>
+<availability>in stock</availability>
+<description>Διατροφικό πακέτο με 24 συσκευασίες των 375 γραμμαρίων σε 6 διαφορετικές πλήρεις και πεντανόστιμες μαγειρευτές υγρές τροφές (κοτόπουλο, γαλοπούλα, πάπια, Ιβηρικό χοιρινό, μοσχάρι και ψάρι)!</description>
+<condition>new</condition>
+<sale_price>90.96</sale_price>
+</product>
+<product>
+<id>35430</id>
+<name>PLATINUM ADULT Mix Menu Μαγειρευτών (FSG) Υγρών Τροφών Σκύλου 24 x 375gr - Συνδυασμός 2</name>
+<link>https://platinumhellas.gr/katastima/platinum-adult-mix-menu-chicken-beef-duck-iberico-salmon-24-375-gr/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2022/09/PLATINUM-MIX-ΜΑΓΕΙΡΕΜΕΝΕΣ-ΥΓΡΕΣ-ΤΡΟΦΕΣ-ΣΚΥΛΟΥ-ΜΕ-ΦΡΕΣΚΟ-ΚΡΕΑΣ-12-ΣΥΣΚΕΥΑΣΙΕΣ-DOGGER.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος > Υγρή τροφή-μαγειρεμένο γεύμα</category_path>
+<price_with_vat>90.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740982</mpn>
+<gtin>4260208740982</gtin>
+<barcode>4260208740982</barcode>
+<quantity>28</quantity>
+<availability>in stock</availability>
+<description>Διατροφικό πακέτο με 24 συσκευασίες των 375 γραμμαρίων σε 6 διαφορετικές πλήρεις και πεντανόστιμες μαγειρευτές υγρές τροφές (κοτόπουλο, γαλοπούλα, πάπια, Ιβηρικό χοιρινό, μοσχάρι και σολομός)!</description>
+<condition>new</condition>
+<sale_price>90.96</sale_price>
+</product>
+<product>
+<id>35426</id>
+<name>PLATINUM ADULT Mix Menu Μαγειρευτών (FSG) Υγρών Τροφών Σκύλου 12 x 375gr - Συνδυασμός 2</name>
+<link>https://platinumhellas.gr/katastima/platinum-adult-mix-menu-chicken-beef-duck-iberico-salmon-12-375-gr/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2022/09/PLATINUM-MIX-ΜΑΓΕΙΡΕΜΕΝΕΣ-ΥΓΡΕΣ-ΤΡΟΦΕΣ-ΣΚΥΛΟΥ-ΜΕ-ΦΡΕΣΚΟ-ΚΡΕΑΣ-12-ΣΥΣΚΕΥΑΣΙΕΣ-DOGGER.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος > Υγρή τροφή-μαγειρεμένο γεύμα</category_path>
+<price_with_vat>46.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740981</mpn>
+<gtin>4260208740981</gtin>
+<barcode>4260208740981</barcode>
+<quantity>16</quantity>
+<availability>in stock</availability>
+<description>Διατροφικό πακέτο με 12 συσκευασίες των 375 γραμμαρίων σε 6 διαφορετικές πλήρεις και πεντανόστιμες μαγειρευτές υγρές τροφές (κοτόπουλο, γαλοπούλα, πάπια, Ιβηρικό χοιρινό, μοσχάρι και σολομός)!</description>
+<condition>new</condition>
+<sale_price>46.96</sale_price>
+</product>
+<product>
+<id>35424</id>
+<name>PLATINUM ADULT Mix Menu Μαγειρευτών (FSG) Υγρών Τροφών Σκύλου 12 x 375gr - Συνδυασμός 1</name>
+<link>https://platinumhellas.gr/katastima/platinum-adult-mix-menu-chicken-beef-duck-iberico-fish-12-375-gr/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2022/09/PLATINUM-MIX-ΜΑΓΕΙΡΕΜΕΝΕΣ-ΥΓΡΕΣ-ΤΡΟΦΕΣ-ΣΚΥΛΟΥ-ΜΕ-ΦΡΕΣΚΟ-ΚΡΕΑΣ-12-ΣΥΣΚΕΥΑΣΙΕΣ-DOGGER.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος > Υγρή τροφή-μαγειρεμένο γεύμα</category_path>
+<price_with_vat>46.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740980</mpn>
+<gtin>4260208740980</gtin>
+<barcode>4260208740980</barcode>
+<quantity>33</quantity>
+<availability>in stock</availability>
+<description>Διατροφικό πακέτο με 12 συσκευασίες των 375 γραμμαρίων σε 6 διαφορετικές πλήρεις και πεντανόστιμες μαγειρευτές υγρές τροφές (κοτόπουλο, γαλοπούλα, πάπια, Ιβηρικό χοιρινό, μοσχάρι και ψάρι)!</description>
+<condition>new</condition>
+<sale_price>46.96</sale_price>
+</product>
+<product>
+<id>35321</id>
+<name>PLATINUM Meatcrisp Δοκιμαστικό Πακέτο Ξηράς Τροφής Γάτας</name>
+<link>https://platinumhellas.gr/katastima/cat-food-sample-package/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2022/09/ΠΑΚΕΤΟ-ΔΕΙΓΜΑΤΩΝ-ΔΟΚΙΜΗΣ-ΠΕΝΤΑΝΟΣΤΙΜΗΣ-ΚΑΙ-ΘΡΕΠΤΙΚΗΣ-ΑΠΟΞΗΡΑΜΕΝΗΣ-ΞΗΡΑΣ-ΤΡΟΦΗΣ-ΓΙΑ-ΓΑΤΕΣ-PLATINUM-MEATCRISP.png</image>
+<category>Γάτα > Δείγματα τροφών γάτας</category>
+<category_path>Γάτα > Δείγματα τροφών γάτας</category_path>
+<price_with_vat>0.00</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<quantity>0</quantity>
+<availability>out of stock</availability>
+<description>ΔΟΚΙΜΑΣΤΙΚΟ ΠΑΚΕΤΟ ΑΠΟΞΗΡΑΜΕΝΗΣ ΞΗΡΑΣ ΤΡΟΦΗΣ ΓΙΑ ΓΑΤΕΣ PLATINUM MEATCRISP Το δοκιμαστικό πακέτο PLATINUM Meatcrisp αποτελείται από 3 συσκευασίες των 50 γραμμαρίων (Kitten, Adult, Sterilised). Η πλήρης αποξηραμένη ξηρά τροφή Platinum Meatcrisp είναι κατάλληλη για γάτες κάθε ράτσας, χάρη στην φυσική της, υγιεινή σύνθεση και την ευκολία με την οποία αφομοιώνεται. Απαλλαγμένη από ανεπιθύμητα πρόσθετα, που καταπονούν τον οργανισμό.*Τα δείγματα αποστέλλονται σύμφωνα με την υπάρχουσα διαθεσιμότητα.</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>35276</id>
+<name>PLATINUM Αντιολισθητικό Μπωλ Μελαμίνης Για Φαγητό, Νερό Γάτας 160ml</name>
+<link>https://platinumhellas.gr/katastima/platinum-simons-cat-food-water-bowl-160-ml/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2022/09/PLATINUM-ΑΝΤΙΟΛΙΣΘΗΤΙΚΟ-ΜΠΩΛ-ΜΕΛΑΜΙΝΗΣ-ΓΙΑ-ΦΑΓΗΤΟ-ΚΑΙ-ΝΕΡΟ-ΓΑΤΑΣ-SIMONS-CAT.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Όλα τα Προϊόντα</category_path>
+<price_with_vat>12.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<quantity>21</quantity>
+<availability>in stock</availability>
+<description>Αντιολισθητικό μπωλ μελαμίνης με αφαιρούμενο εσωτερικό μπωλ για φαγητό και νερό γάτας.</description>
+<condition>new</condition>
+</product>
+<product>
+<id>35274</id>
+<name>PLATINUM Αντιολισθητικό Μπωλ Μελαμίνης Για Φαγητό, Νερό Σκύλου 350ml</name>
+<link>https://platinumhellas.gr/katastima/platinum-dog-food-water-bowl-350-ml/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2022/09/PLATINUM-ΜΠΩΛ-ΓΙΑ-ΦΑΓΗΤΟ-ΚΑΙ-ΝΕΡΟ-ΣΚΥΛΟΥ-ΜΕ-ΠΕΡΙΒΛΗΜΑ-ΜΕΛΑΜΙΝΗΣ-350ML.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος > Αξεσουάρ</category_path>
+<price_with_vat>14.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<quantity>-3</quantity>
+<availability>out of stock</availability>
+<description>Αντιολισθητικό μπωλ μελαμίνης με αφαιρούμενο εσωτερικό μπωλ για φαγητό και νερό σκύλου.</description>
+<condition>new</condition>
+</product>
+<product>
+<id>35271</id>
+<name>PLATINUM Θήκη Για Σακουλάκια Περιττωμάτων Σκύλου με Κλιπ</name>
+<link>https://platinumhellas.gr/katastima/hunter-poop-bag-premium-case/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2022/09/PLATINUM-ΘΗΚΗ-ΓΙΑ-ΣΑΚΟΥΛΑΚΙΑ-ΠΕΡΙΣΥΛΛΟΓΗΣ-ΠΕΡΙΤΤΩΜΑΤΩΝ-ΣΚΥΛΟΥ-HUNTER.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος > Αξεσουάρ</category_path>
+<price_with_vat>6.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<quantity>36</quantity>
+<availability>in stock</availability>
+<description>Πρακτική και υψηλής ποιότητας θήκη για σακουλάκια περισυλλογής περιττωμάτων σκύλου από υλικό 3D mesh σε συνεργασία με την HUNTER .</description>
+<condition>new</condition>
+</product>
+<product>
+<id>34539</id>
+<name>PLATINUM Oral Clean + Care Classic Τζελ Στοματικής Υγιεινής 120ml</name>
+<link>https://platinumhellas.gr/katastima/platinum-natural-oral-clean-care-gel-classic-120ml/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2019/12/img1200-occ_classic_gel1.jpg</image>
+<category>Γάτα > Περιποίηση > Στοματική Υγιεινή Γάτας</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>32.90</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740092</mpn>
+<gtin>4260208740092</gtin>
+<barcode>4260208740092</barcode>
+<quantity>0</quantity>
+<availability>out of stock</availability>
+<description>Εξειδικευμένο τζελ κατά της πέτρας, κακοσμίας και φλεγμονής ούλων, με άρωμα μέντας. Κατάλληλο για σκύλους και γάτες.</description>
+<condition>new</condition>
+</product>
+<product>
+<id>34535</id>
+<name>PLATINUM Oral Clean + Care Forte Σπρέυ Στοματικής Υγιεινής 65ml</name>
+<link>https://platinumhellas.gr/katastima/platinum-natural-oral-clean-care-spray-forte/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2022/08/PLATINUM-NATURAL-ORAL-CLEAN-CARE-SPRAY-FORTE-ΑΠΟΜΑΚΡΥΝΣΗ-ΠΕΤΡΑΣ-ΚΑΚΟΣΜΙΑΣ-ΕΡΕΘΙΣΜΕΝΩΝ-ΟΥΛΩΝ-ΣΕ-ΣΚΥΛΟΥΣ-ΓΑΤΕΣ-65-ML.jpg</image>
+<category>Γάτα > Περιποίηση > Στοματική Υγιεινή Γάτας</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>32.90</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740177</mpn>
+<gtin>4260208740177</gtin>
+<barcode>4260208740177</barcode>
+<quantity>0</quantity>
+<availability>out of stock</availability>
+<description>Εξειδικευμένο σπρέυ κατά της πέτρας, κακοσμίας και φλεγμονής ούλων, με άρωμα μέντας. Κατάλληλο για σκύλους και γάτες.</description>
+<condition>new</condition>
+</product>
+<product>
+<id>40046</id>
+<name>PLATINUM Δοσομετρητής Μαγειρευτής (FSG) Ξηράς Τροφής</name>
+<link>https://platinumhellas.gr/katastima/measuring-cup/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2021/01/PLATINUM-ΔΟΣΟΜΕΤΡΗΤΗΣ-ΜΑΓΕΙΡΕΥΤΗΣ-ΤΡΟΦΗΣ-ΣΚΥΛΟΥ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος > Αξεσουάρ</category_path>
+<price_with_vat>0.00</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<quantity>321</quantity>
+<availability>in stock</availability>
+<description>Ο πρακτικός δοσομετρητής είναι κατάλληλος για όλες τις μαγειρευτές ( FSG ) ξηρές τροφές της PLATINUM και έτσι βοηθά στην μέτρηση της σωστής ποσότητας τροφής για τον σκύλο σας με ακρίβεια και ευκολία.</description>
+<condition>new</condition>
+</product>
+<product>
+<id>17551</id>
+<name>PLATINUM Healing Balm Αλοιφή Βάλσαμο για Πληγές &amp; Επούλωση 40ml</name>
+<link>https://platinumhellas.gr/katastima/platinum-natural-healing-balm/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2019/12/PLATINUM-SKIN-CARE-ΕΠΟΥΛΩΤΙΚΗ-ΑΛΟΙΦΗ-ΔΕΡΜΑΤΟΣ-ΣΚΥΛΟΥ.jpg</image>
+<category>Γάτα > Περιποίηση > Φροντίδα Δέρματος Γάτας</category>
+<category_path>Σκύλος > Περιποίηση</category_path>
+<price_with_vat>18.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740689</mpn>
+<gtin>4260208740689</gtin>
+<barcode>4260208740689</barcode>
+<quantity>0</quantity>
+<availability>out of stock</availability>
+<description>Φυσική αλοιφή-βάλσαμο για πληγές και επούλωση. Κατάλληλο για σκύλους και γάτες.</description>
+<condition>new</condition>
+</product>
+<product>
+<id>17550</id>
+<name>PLATINUM Oral Clean + Care Classic Σπρέυ Στοματικής Υγιεινής 65ml</name>
+<link>https://platinumhellas.gr/katastima/platinum-natural-oral-clean-care-spray-classic/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2019/12/img1200-occ-classic_spray1.jpg</image>
+<category>Γάτα > Περιποίηση > Στοματική Υγιεινή Γάτας</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>29.90</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740115</mpn>
+<gtin>4260208740115</gtin>
+<barcode>4260208740115</barcode>
+<quantity>15</quantity>
+<availability>in stock</availability>
+<description>Εξειδικευμένο σπρέυ κατά της πέτρας, κακοσμίας και φλεγμονής ούλων. Κατάλληλο για σκύλους και γάτες.</description>
+<condition>new</condition>
+</product>
+<product>
+<id>17542</id>
+<name>PLATINUM Oral Clean + Care Forte Τζελ Στοματικής Υγιεινής 120ml</name>
+<link>https://platinumhellas.gr/katastima/platinum-natural-oral-clean-care-gel-forte/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2019/12/occ-gel.jpg</image>
+<category>Γάτα > Περιποίηση > Στοματική Υγιεινή Γάτας</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>36.98</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740160</mpn>
+<gtin>4260208740160</gtin>
+<barcode>4260208740160</barcode>
+<quantity>0</quantity>
+<availability>out of stock</availability>
+<description>Ενισχυμένο τζελ κατά της πέτρας, κακοσμίας και φλεγμονής ούλων με λάδι σολομού. Κατάλληλο για σκύλους και γάτες.</description>
+<condition>new</condition>
+</product>
+<product>
+<id>17536</id>
+<name>PLATINUM Click-Bits Μαγειρευτές Λιχουδιές Σκύλου, Κοτόπουλο &amp; Αρνί</name>
+<link>https://platinumhellas.gr/katastima/platinum-natural-click-bits-chicken-lamb-1x300gr/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2024/02/PLATINUM-CLICK-BITS-CHICKEN-LAMB-ΜΑΓΕΙΡΕΥΤΕΣ-ΛΙΧΟΥΔΙΕΣ-ΣΚΥΛΟΥ-ΜΕ-ΦΡΕΣΚΟ-ΚΡΕΑΣ-ΚΟΤΟΠΟΥΛΟΥ-ΚΑΙ-ΑΡΝΙΟΥ-150ΓΡ.jpg</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Σκύλος</category_path>
+<price_with_vat>4.56</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>4260208740559</mpn>
+<gtin>4260208740559</gtin>
+<barcode>4260208740559</barcode>
+<availability>in stock</availability>
+<description>Νόστιμες, θρεπτικές και εύπεπτες μαγειρευτές ( FSG ) λιχουδιές σκύλου, με 76% φρέσκο κρέας αρνιού και κοτόπουλου. Ιδανικές για εκπαίδευση και επιβράβευση!</description>
+<condition>new</condition>
+<sale_price>0.00</sale_price>
+</product>
+<product>
+<id>17253</id>
+<name>PLATINUM Πακέτο Καλωσορίσματος Μαγειρευτών (FSG) Ξηρών &amp; Υγρών Τροφών για Κουτάβια, Κοτόπουλο</name>
+<link>https://platinumhellas.gr/katastima/paketo-kalosorismatos-puppy-start-1-syskevasia-xiri-trofu-kotopoulo-gia-koutavia-1-5kg-2-menou-platinum-kotopoulo-gia-koutavia/?utm_source=Skroutz&amp;utm_campaign=Skroutz%20v2&amp;utm_medium=cpc&amp;utm_term=adtribes</link>
+<image>https://platinumhellas.gr/wp-content/uploads/2019/12/Gemini_Generated_Image_63iait63iait63ia.png</image>
+<category>Όλα τα Προϊόντα</category>
+<category_path>Όλα τα Προϊόντα</category_path>
+<price_with_vat>25.96</price_with_vat>
+<manufacturer>Platinum Pet Food &amp; Care</manufacturer>
+<mpn>7450757873885</mpn>
+<gtin>7450757873885</gtin>
+<barcode>7450757873885</barcode>
+<quantity>33</quantity>
+<availability>in stock</availability>
+<description>Πακέτο Καλωσορίσματος Μαγειρευτών ( FSG ) ξηρών και υγρών τροφών για κουτάβια (PLATINUM PUPPY κοτόπουλο και PLATINUM MENU PUPPY Κοτόπουλο).</description>
+<condition>new</condition>
+<sale_price>25.96</sale_price>
+</product>
 </products>
-</mywebstore>
+</platinumhellas_gr>
