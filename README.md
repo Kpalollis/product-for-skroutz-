@@ -1,37 +1,28 @@
 # product-for-skroutz-
-To συγκεκριμένο repository περιέχει τα εργαλεία, τα scripts ή τα δεδομένα που σχετίζονται με το προϊόν για την πλατφόρμα του Skroutz (π.χ. Skroutz XML/JSON Feed, Integration API ή Web Scraper).
+This repository contains tools, scripts, or data related to the product for the Skroutz platform (e.g., Skroutz XML/JSON Feed, Integration API, or Web Scraper).
 
-Περιεχόμενα
+Contents
 
-Χαρακτηριστικά
+Features
 
-Προαπαιτούμενα
+Prerequisites
 
-Εγκατάσταση
+Installation
 
-Χρήση
+Usage
 
-Δομή Αρχείων
+File Structure
 
-Συνεισφορά
+Contributing
 
-Άδεια Χρήσης
+License
 
-Χαρακτηριστικά
+Features
 
-Δημιουργία XML Feed: Αυτόματη παραγωγή αρχείου XML σύμφωνα με τις επίσημες προδιαγραφές του Skroutz Analytics / Marketplace.
+XML Feed Generation: Automatic generation of an XML file in accordance with official Skroutz Analytics / Marketplace specifications.
 
-Χαρτογράφηση Κατηγοριών: Αντιστοίχιση των προϊόντων του e-shop με τις κατηγορίες του Skroutz.
+Category Mapping: Mapping e-shop products to Skroutz categories.
 
-Συγχρονισμός Αποθέματος & Τιμών: Ενημέρωση των διαθέσιμων τεμαχίων και των τιμών σε πραγματικό χρόνο.
+Inventory & Price Synchronization: Real-time updates of stock levels and prices.
 
-Error Logging: Καταγραφή σφαλμάτων κατά τη διάρκεια της παραγωγής του feed ή των κλήσεων API.
-
-Προαπαιτούμενα
-Πριν ξεκινήσετε, βεβαιωθείτε ότι διαθέτετε:
-
-Python 3.9+ / Node.js 18+ (προσαρμόστε ανάλογα με τη γλώσσα προγραμματισμού σας)
-
-Λογαριασμό Skroutz Merchants / API Key (εφόσον γίνεται χρήση του API)
-
-Πρόσβαση στη βάση δεδομένων του e-shop
+Error Logging: Logging of errors during feed generation or API calls.
